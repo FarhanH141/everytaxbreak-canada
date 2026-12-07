@@ -588,8 +588,8 @@
       .facts div, .facts div:nth-child(odd) { border-right: 0; }
       .facts div:last-child { border-bottom: 0; }
       .dial { padding: 16px; }
-      .doit .opens { flex-direction: column; }
-      .doit .opens .btn { white-space: normal; }
+      .doit .opens { flex-direction: column; align-items: stretch; }
+      .doit .opens .btn { flex: none; width: 100%; min-height: 44px; white-space: normal; }
       .hl .hr { grid-template-columns: minmax(0, 1fr) auto; }
       .hl .hr span.fig { grid-column: 1; grid-row: 2; padding: 0 0 12px; }
       .hl .hr .x { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
