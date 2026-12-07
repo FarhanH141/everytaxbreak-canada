@@ -20,8 +20,8 @@
     }
   ],
   "rewrites": [
-    { "source": "/all", "destination": "/index.html" },
-    { "source": "/my-list", "destination": "/index.html" },
-    { "source": "/agent", "destination": "/index.html" }
+    { "source": "/all", "destination": "/" },
+    { "source": "/my-list", "destination": "/" },
+    { "source": "/agent", "destination": "/" }
   ]
 }
