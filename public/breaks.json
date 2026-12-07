@@ -1,0 +1,2199 @@
+[
+  {
+    "slug": "sred-investment-tax-credit",
+    "name": "SR&ED 35% enhanced investment tax credit",
+    "line": "A Canadian-controlled private corporation (CCPC) earns a 35% refundable investment tax credit on up to $6 million of qualified scientific research and experimental development expenditures for tax years starting after December 15, 2024 (up from the previous $3 million expenditure limit).",
+    "c": "equity",
+    "f": "startup biz",
+    "k": "Refundable credit",
+    "h": "C",
+    "d": "J",
+    "b": 2100000,
+    "basis": "on $6M of qualified SR&ED",
+    "n": true,
+    "s": "open",
+    "l": 127,
+    "law": "ITA s. 127(5) · Form T661",
+    "srcTitle": "CRA SR&ED Investment Tax Credit Policy",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/investment-tax-credit-policy.html",
+    "steps": [
+      [
+        "Verify eligible R&D work",
+        "Must be a systematic investigation or search in science or technology by experiment or analysis (basic research, applied research, or experimental development)."
+      ],
+      [
+        "Track salaries, materials and contractors",
+        "Include eligible Canadian salaries, materials consumed or transformed, and 80% of arms-length Canadian SR&ED contract payments."
+      ],
+      [
+        "File Form T661 with your T2 return",
+        "Submit Form T661 and Schedule T2SCH31 before your reporting deadline (18 months after the end of the corporation’s tax year, no extensions)."
+      ]
+    ],
+    "needs": [
+      "Contemporaneous technical project logs, hypotheses and test results",
+      "T4 payroll breakdowns for technical staff",
+      "Form T661 and Schedule 31"
+    ],
+    "watch": [
+      "The 18-month filing deadline is statutory—the CRA cannot accept a late SR&ED claim even by one day.",
+      "Government grants and provincial R&D credits reduce the qualified SR&ED expenditure pool."
+    ]
+  },
+  {
+    "slug": "ccpc-immediate-expensing-cca",
+    "name": "Immediate expensing & enhanced first-year CCA",
+    "line": "Allows an eligible CCPC to deduct up to $1.5 million (generating up to $1,050,000 in additional first-year Capital Cost Allowance on $2,550,000 of capital acquisitions) in the year eligible depreciable property becomes available for use.",
+    "c": "biz",
+    "f": "startup biz",
+    "k": "Deduction",
+    "h": "C",
+    "d": "D",
+    "b": 346500,
+    "basis": "on $1,050,000 extra Year-1 CCA",
+    "n": false,
+    "s": "open",
+    "l": 20,
+    "law": "ITA s. 20(1)(a) · Reg. 1100",
+    "srcTitle": "Department of Finance Explanatory Notes on Immediate Expensing",
+    "srcUrl": "https://fin.canada.ca/drleg-apl/2022/ita-lir-0222-1-n-eng.html",
+    "steps": [
+      [
+        "Acquire eligible capital property",
+        "Excludes long-lived buildings and goodwill (CCA Classes 1 to 6, 14.1, 17, 47, 49 and 51)."
+      ],
+      [
+        "Put the asset into use before year-end",
+        "The equipment must be available for use in the business before your fiscal year-end to claim CCA for that year."
+      ],
+      [
+        "Allocate the limit across associated CCPCs",
+        "Associated corporations share the immediate expensing limit on T2 Schedule 8."
+      ]
+    ],
+    "needs": [
+      "Purchase invoices and delivery/commissioning dates",
+      "T2 Schedule 8 (Capital Cost Allowance)"
+    ],
+    "watch": [
+      "Selling the asset later for more than its undepreciated capital cost triggers CCA recapture taxed as ordinary business income."
+    ]
+  },
+  {
+    "slug": "lifetime-capital-gains-exemption",
+    "name": "Lifetime Capital Gains Exemption (LCGE)",
+    "line": "Up to $1,250,000 of capital gains on Qualified Small Business Corporation (QSBC) shares or qualified farm and fishing property are completely exempt from federal tax ($625,000 taxable capital gain deduction on Line 25400).",
+    "c": "equity",
+    "f": "startup biz highearner",
+    "k": "Exclusion",
+    "h": "C",
+    "d": "A",
+    "b": 206250,
+    "basis": "on $1,250,000 of QSBC gain",
+    "n": true,
+    "s": "open",
+    "l": 110,
+    "law": "ITA s. 110.6 · Line 25400",
+    "srcTitle": "Department of Finance Explanatory Notes — ITA s. 110.6 ($1,250,000 LCGE)",
+    "srcUrl": "https://fin.canada.ca/drleg-apl/2025/nwmm-amvm-1-n-2-1125-eng.pdf",
+    "steps": [
+      [
+        "Meet the 24-month holding and 50% asset test",
+        "You or a related person must hold the CCPC shares for 24 months before sale, and over 50% of the company’s fair market value must be used in an active business in Canada during that period."
+      ],
+      [
+        "Purify passive assets before sale",
+        "At the exact time of sale, at least 90% of the corporation’s fair market value must be active business assets in Canada."
+      ],
+      [
+        "Claim the deduction on Form T657 and Line 25400",
+        "Report the disposition on Schedule 3 and claim the capital gains deduction on Line 25400."
+      ]
+    ],
+    "needs": [
+      "Corporate balance sheets proving the 50% (24-month) and 90% (at-sale) active asset tests",
+      "Form T657 and Schedule 3",
+      "Check your Cumulative Net Investment Loss (CNIL) balance on Form T936"
+    ],
+    "watch": [
+      "A Cumulative Net Investment Loss (CNIL) or prior ABIL claims reduce how much LCGE you can use in the year.",
+      "Large LCGE claims can trigger federal Alternative Minimum Tax (AMT)."
+    ]
+  },
+  {
+    "slug": "principal-residence-exemption",
+    "name": "The principal residence exemption",
+    "line": "100% of the capital gain on selling the home you or your family ordinarily inhabited is tax-free when designated for every year you owned it (plus one bonus bridging year under the '1 + years' formula).",
+    "c": "home",
+    "f": "home",
+    "k": "Exclusion",
+    "h": "Y",
+    "d": "A",
+    "b": 165000,
+    "basis": "on $1,000,000 of home gain",
+    "n": false,
+    "s": "open",
+    "l": 40,
+    "law": "ITA s. 40(2)(b) · Form T2091(IND)",
+    "srcTitle": "CRA Principal Residence and Other Real Estate",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "steps": [
+      [
+        "Confirm the property was ordinarily inhabited",
+        "You, your spouse/common-law partner, or your child must have lived in the housing unit at some point in each designated year."
+      ],
+      [
+        "Choose which property to designate if you own two",
+        "A family unit (spouses and minor children) can designate only one property per calendar year across a home and a cottage."
+      ],
+      [
+        "Report the sale on Schedule 3 and Form T2091(IND)",
+        "Every principal residence sale must be reported on your T1 return for the year of sale, even when the entire gain is exempt."
+      ]
+    ],
+    "needs": [
+      "Purchase and sale closing statements",
+      "Schedule 3 and Form T2091(IND) (Designation of a Property as a Principal Residence)"
+    ],
+    "watch": [
+      "Residential property held for less than 365 consecutive days is deemed taxable business flipping income (100% taxable, no exemption) unless a life-event exception applies.",
+      "Failing to report the sale on Schedule 3 allows the CRA to reassess beyond the normal 3-year period and levy up to an $8,000 late-designation penalty."
+    ]
+  },
+  {
+    "slug": "first-time-buyer-gst-relief",
+    "name": "First-time home buyers’ GST relief on new homes",
+    "line": "Eliminates 100% of the 5% federal GST on newly built or substantially renovated homes priced up to $1 million for first-time home buyers (saving up to $50,000 upfront), with partial relief phasing out between $1 million and $1.5 million.",
+    "c": "home",
+    "f": "fhsa home",
+    "k": "Refundable credit",
+    "h": "Y",
+    "d": "D",
+    "b": 50000,
+    "basis": "on a $1,000,000 new home",
+    "n": true,
+    "s": "open",
+    "l": 254,
+    "law": "Excise Tax Act · Budget 2025/2026",
+    "srcTitle": "Department of Finance Canada — First-Time Home Buyers GST Relief Briefing",
+    "srcUrl": "https://www.canada.ca/en/department-finance/corporate/transparency/2025/briefing-binder-created-occasion-appearance-standing-committee-on-finance-october-6-2025.html",
+    "steps": [
+      [
+        "Verify first-time buyer status",
+        "Must be at least 18, a Canadian citizen or permanent resident, and not have lived in a home owned by you or your spouse/partner in the current or 4 preceding calendar years."
+      ],
+      [
+        "Purchase a newly constructed home",
+        "Applies to new homes from a builder, owner-built homes, or shares in a co-op housing corporation under agreements entered into on or after May 27, 2025."
+      ],
+      [
+        "Claim through the builder or file the CRA GST/HST New Housing Rebate",
+        "Builders can credit the rebate directly on closing, or you can file Form GST190 with the CRA."
+      ]
+    ],
+    "needs": [
+      "Builder Agreement of Purchase and Sale and Statement of Adjustments",
+      "Form GST190 (GST/HST New Housing Rebate Application)"
+    ],
+    "watch": [
+      "You or an eligible relation must be the first occupant to inhabit the new home as a primary place of residence."
+    ]
+  },
+  {
+    "slug": "small-business-deduction-ccpc",
+    "name": "The 9% CCPC Small Business Deduction",
+    "line": "Cuts the federal corporate income tax rate from 15% to 9% on the first $500,000 of active business income earned in Canada by a Canadian-controlled private corporation (or down to 4.5% for zero-emission technology manufacturing profits).",
+    "c": "equity",
+    "f": "startup biz",
+    "k": "Lower rate",
+    "h": "C",
+    "d": "J",
+    "b": 30000,
+    "basis": "on $500,000 active business income",
+    "n": false,
+    "s": "open",
+    "l": 125,
+    "law": "ITA s. 125 · T2 Return",
+    "srcTitle": "Department of Finance — Small Business Deduction 9% Rate",
+    "srcUrl": "https://fin.canada.ca/drleg-apl/2022/ita-lir-0222-1-n-eng.html",
+    "steps": [
+      [
+        "Maintain CCPC status throughout the year",
+        "The corporation must be resident in Canada and not controlled directly or indirectly by non-residents or public corporations."
+      ],
+      [
+        "Keep passive investment income under $50,000",
+        "The $500,000 business limit phases out by $5 for every $1 of Adjusted Aggregate Investment Income (AAII) over $50,000 (vanishing at $150,000) and when taxable capital exceeds $10M."
+      ],
+      [
+        "Allocate the $500,000 limit on T2 Schedule 23",
+        "Associated corporations must share the $500,000 annual business limit."
+      ]
+    ],
+    "needs": [
+      "T2 Corporate Income Tax Return and Schedule 23 (Agreement Among Associated CCPCs)",
+      "Passive investment income (AAII) tracking on Schedule 7"
+    ],
+    "watch": [
+      "Personal Services Businesses (incorporated contractors who would be employees but for the corporation) are denied the 9% rate and taxed at 28% federally plus provincial tax."
+    ]
+  },
+  {
+    "slug": "home-buyers-plan-60000",
+    "name": "Withdraw $60,000 from your RRSP for a first home (HBP)",
+    "line": "Withdraw up to $60,000 tax-free from your RRSP ($120,000 for a couple), up from the old $35,000 cap, with no withholding tax to buy or build a qualifying first home—and stack it with your FHSA.",
+    "c": "home",
+    "f": "fhsa home",
+    "k": "Deferral",
+    "h": "Y",
+    "d": "D",
+    "b": 19800,
+    "basis": "on $60,000 untaxed RRSP withdrawal",
+    "n": true,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146.01 · Form T1036",
+    "srcTitle": "Department of Finance — Home Buyers' Plan $60,000 Limit",
+    "srcUrl": "https://www.budget.canada.ca/update-miseajour/2024/report-rapport/FES-EEA-2024-en.pdf",
+    "steps": [
+      [
+        "Ensure RRSP funds sit in the account for at least 90 days",
+        "Contributions made to an RRSP less than 90 days before an HBP withdrawal are not deductible."
+      ],
+      [
+        "Submit Form T1036 to your RRSP issuer",
+        "Sign a written agreement to buy or build a qualifying home and withdraw the funds within 30 days of taking title."
+      ],
+      [
+        "Repay 1/15th annually over 15 years",
+        "Designate repayments on Schedule 7 starting after the extended repayment grace period."
+      ]
+    ],
+    "needs": [
+      "Form T1036 (Home Buyers' Plan Request to Withdraw Funds from an RRSP)",
+      "Written Agreement of Purchase and Sale"
+    ],
+    "watch": [
+      "Missing an annual 1/15th HBP repayment on Schedule 7 adds that year’s required installment directly to your taxable income on Line 12900."
+    ]
+  },
+  {
+    "slug": "individual-pension-plan-ipp",
+    "name": "Defined benefit RPP or Individual Pension Plan (IPP)",
+    "line": "For incorporated business owners and executives aged 40+, an IPP or defined benefit RPP allows tax-deductible pension funding up to the 2026 money-purchase/DB limit of $35,390 ($3,932.22 per year of service), plus deductible past-service and terminal funding.",
+    "c": "ret",
+    "f": "startup biz highearner",
+    "k": "Deferral",
+    "h": "C",
+    "d": "D",
+    "b": 11679,
+    "basis": "on $35,390 2026 MP/DB limit",
+    "n": false,
+    "s": "open",
+    "l": 147,
+    "law": "ITA s. 147.2 · Line 20700",
+    "srcTitle": "CRA MP, DB, RRSP, DPSP, ALDA and TFSA Limits (2026)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "steps": [
+      [
+        "Pay T4 employment salary from your corporation",
+        "IPP pensionable service requires T4 salary rather than dividend-only compensation."
+      ],
+      [
+        "Have an actuary prepare the valuation report",
+        "An actuary calculates the maximum deductible corporate contribution based on age and T4 earnings up to the $3,932.22 DB accrual cap for 2026."
+      ],
+      [
+        "Deduct corporate contributions and investment management fees",
+        "Contributions and actuarial fees are 100% tax-deductible to the corporation."
+      ]
+    ],
+    "needs": [
+      "Actuarial valuation report and CRA pension registration",
+      "History of T4 remuneration from the sponsoring company"
+    ],
+    "watch": [
+      "Creating an IPP generates a Pension Adjustment (PA) that reduces your personal RRSP deduction room."
+    ]
+  },
+  {
+    "slug": "rrsp-contribution-limit",
+    "name": "Max your RRSP ($33,810 in 2026)",
+    "line": "Deduct up to 18% of last year’s earned income to a maximum of $33,810 for 2026 ($32,490 for 2025), plus all unused carry-forward room shown on your Notice of Assessment. Contributions in the first 60 days of the year count for the prior return.",
+    "c": "ret",
+    "f": "job biz highearner inv",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "M",
+    "b": 11157,
+    "basis": "on $33,810 at 33% top rate",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146 · Line 20800",
+    "srcTitle": "CRA — How contributions affect your RRSP deduction limit (2026: $33,810)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "steps": [
+      [
+        "Check your exact deduction limit on your Notice of Assessment",
+        "Your available RRSP limit equals unused room from prior years plus 18% of prior-year earned income (up to $33,810 for 2026), minus any Pension Adjustment (PA)."
+      ],
+      [
+        "Contribute before the first-60-days deadline (March 2)",
+        "Contributions made between January 1 and the 60th day of the year can be deducted on either the prior tax year’s T1 return or carried forward."
+      ],
+      [
+        "Report on Schedule 7 and claim on Line 20800",
+        "You can contribute now to grow tax-deferred and delay claiming the deduction on Schedule 7 until a higher-income year."
+      ]
+    ],
+    "needs": [
+      "Latest CRA Notice of Assessment or CRA My Account room statement",
+      "Official RRSP contribution receipts (March–December and First 60 Days)",
+      "Schedule 7"
+    ],
+    "watch": [
+      "Exceeding your RRSP deduction limit by more than the $2,000 lifetime buffer triggers a 1% per month penalty tax on Form T1-OVP.",
+      "You must convert your RRSP to a RRIF or annuity by December 31 of the year you turn 71."
+    ]
+  },
+  {
+    "slug": "spousal-rrsp-income-splitting",
+    "name": "Contribute to a Spousal RRSP for pre-65 income splitting",
+    "line": "The higher-earning spouse contributes up to their own $33,810 RRSP limit and claims the deduction at their top marginal bracket on Line 20800, while the lower-income spouse owns the plan and pays tax at their lower bracket on withdrawals after 3 calendar years.",
+    "c": "ret",
+    "f": "job biz highearner retired",
+    "k": "Lower rate",
+    "h": "Y",
+    "d": "M",
+    "b": 11157,
+    "basis": "on $33,810 spousal contribution",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146(5.1) · Line 20800",
+    "srcTitle": "CRA — Contributing to your spouse's or common-law partner's RRSPs",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html",
+    "steps": [
+      [
+        "Open a Spousal RRSP in the lower-income partner’s name",
+        "The lower-income spouse is the annuitant/owner; the higher-income spouse is the contributor."
+      ],
+      [
+        "Contribute using the higher-income spouse’s RRSP room",
+        "You can contribute to a spousal RRSP until December 31 of the year your spouse turns 71, even if you are already over 71."
+      ],
+      [
+        "Make December contributions instead of February to shorten the 3-year attribution clock",
+        "The 3-calendar-year attribution rule counts calendar years, so contributing on December 31 shaves 10 months off the wait compared to March 1."
+      ]
+    ],
+    "needs": [
+      "Spousal RRSP account designated at opening",
+      "Schedule 7 and Line 20800"
+    ],
+    "watch": [
+      "If your spouse withdraws money within the year of contribution or the two preceding calendar years, the withdrawal attributes back to you on Form T2205."
+    ]
+  },
+  {
+    "slug": "child-care-expenses-deduction",
+    "name": "Child care expenses deduction ($8,000 / $5,000 / $11,000)",
+    "line": "Deduct up to $8,000 per child under age 7, $5,000 per child aged 7 to 16, and $11,000 per child eligible for the Disability Tax Credit for daycare, nursery school, nannies, day camps and boarding school.",
+    "c": "family",
+    "f": "kids job biz student",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 7920,
+    "basis": "on $24,000 (3 children under 7) at 33%",
+    "n": false,
+    "s": "open",
+    "l": 63,
+    "law": "ITA s. 63 · Line 21400 · Form T778",
+    "srcTitle": "CRA Line 21400 — Child care expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses.html",
+    "steps": [
+      [
+        "Collect receipts with the caregiver’s SIN or business number",
+        "If an individual provided child care, the receipt must show their Social Insurance Number."
+      ],
+      [
+        "Claim on the lower-income spouse’s return",
+        "Under Form T778 rules, the partner with the lower net income must claim Line 21400 unless they were enrolled in school, hospitalized, or incapable of caring for children."
+      ],
+      [
+        "Complete Form T778 and enter on Line 21400",
+        "The total deduction cannot exceed 2/3 of the claiming parent’s earned income."
+      ]
+    ],
+    "needs": [
+      "Official childcare/camp receipts with SIN",
+      "Form T778 (Child Care Expenses Deduction)"
+    ],
+    "watch": [
+      "Payments to a relative under age 18 (such as an older sibling) or to the child’s other parent are never deductible.",
+      "Medical, clothing, transportation and recreational club fees (like Scouts or regular sports lessons) do not count as child care."
+    ]
+  },
+  {
+    "slug": "multigenerational-home-renovation-credit",
+    "name": "Multigenerational Home Renovation Tax Credit (MHRTC)",
+    "line": "A 14.5% refundable tax credit on up to $50,000 in qualifying renovation expenses (paying up to $7,250 cash back) to build a self-contained secondary suite with its own kitchen, bath and entrance for a senior (65+) or DTC-eligible adult.",
+    "c": "home",
+    "f": "home retired dtc kids",
+    "k": "Refundable credit",
+    "h": "Y",
+    "d": "D",
+    "b": 7250,
+    "basis": "14.5% on $50,000 of renovation costs",
+    "n": false,
+    "s": "open",
+    "l": 122,
+    "law": "ITA s. 122.92 · Line 45355",
+    "srcTitle": "CRA Line 45355 — Multigenerational home renovation tax credit (MHRTC)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-mhrtc.html",
+    "steps": [
+      [
+        "Build a legal self-contained secondary dwelling unit",
+        "Must have a private entrance, kitchen, bathroom and sleeping area meeting local municipal building permits and bylaws."
+      ],
+      [
+        "Claim in the tax year the renovation is completed",
+        "Even if construction spans two calendar years, claim all eligible expenses in the tax year the suite is finished."
+      ],
+      [
+        "Enter on Line 45355 of your T1 return",
+        "Because it is a refundable credit in Step 6, you receive the $7,250 even if you owe zero federal tax."
+      ]
+    ],
+    "needs": [
+      "Contractor invoices with GST/HST registration numbers",
+      "Municipal building permits and final inspection sign-off"
+    ],
+    "watch": [
+      "Only one MHRTC claim is allowed in a qualifying senior’s or DTC-eligible person’s lifetime.",
+      "Appliances, outdoor maintenance, and financing interest cannot be included."
+    ]
+  },
+  {
+    "slug": "flow-through-shares-cmetc",
+    "name": "Flow-through shares & 30% Critical Mineral Exploration Credit",
+    "line": "Deduct 100% of renounced Canadian Exploration Expenses (CEE) against your top-bracket income on Line 22400, plus claim a 30% non-refundable Critical Mineral Exploration Tax Credit (CMETC) or 15% METC on Form T1229.",
+    "c": "inv",
+    "f": "inv highearner",
+    "k": "Deduction",
+    "h": "C",
+    "d": "D",
+    "b": 5190,
+    "basis": "on a $10,000 critical mineral flow-through",
+    "n": false,
+    "s": "open",
+    "l": 66,
+    "law": "ITA s. 66, 127(5) · Line 22400 · Form T1229",
+    "srcTitle": "CRA Line 22400 — Exploration and development expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html",
+    "steps": [
+      [
+        "Subscribe to an eligible flow-through share offering before December 31",
+        "The junior mining issuer renounces Canadian Exploration Expenses (CEE) to you under the look-back rule."
+      ],
+      [
+        "Receive Slip T5013 or T101",
+        "Enter the renounced CEE on Form T1229 and deduct 100% on Line 22400."
+      ],
+      [
+        "Claim the 30% CMETC or 15% METC on Line 41200",
+        " note that the federal credit claimed reduces your CEE pool the following year."
+      ]
+    ],
+    "needs": [
+      "T101 or T5013 tax slip from the issuer",
+      "Form T1229 (Statement of Resource Expenses and Depletion Allowance)"
+    ],
+    "watch": [
+      "Flow-through shares have a deemed Adjusted Cost Base (ACB) of $0, so selling them triggers a capital gain on the entire sale proceeds and can trigger Alternative Minimum Tax (AMT)."
+    ]
+  },
+  {
+    "slug": "rdsp-disability-grant-and-bond",
+    "name": "RDSP 300% Canada Disability Savings Grant & Bond",
+    "line": "For anyone under 49 approved for the Disability Tax Credit, Ottawa matches RDSP contributions by up to 300% ($1,500 on the first $500 and 200% on the next $1,000 = $3,500/yr grant, up to $70,000 lifetime) plus a $1,000/yr bond ($20,000 lifetime).",
+    "c": "ret",
+    "f": "dtc kids",
+    "k": "Grant",
+    "h": "Y",
+    "d": "D",
+    "b": 4500,
+    "basis": "$3,500 annual grant + $1,000 bond on $1,500",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146.4 · Canada Disability Savings Act",
+    "srcTitle": "ESDC / CRA — Registered Disability Savings Plan Grant & Bond User Guide",
+    "srcUrl": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/issuers/user-guide/section3.html/1000",
+    "steps": [
+      [
+        "Get approved for the Disability Tax Credit (Form T2201)",
+        "The beneficiary must be DTC-eligible, a resident of Canada with a SIN, and under age 60 (under age 49 at year-end to receive grants and bonds)."
+      ],
+      [
+        "Open an RDSP at a participating financial institution by December 31",
+        "File tax returns for the past two years so the CRA can verify family net income for the 300%/200% matching tier."
+      ],
+      [
+        "Contribute $1,500 a year (or use 10-year carry-forward up to $10,500 grant/year)",
+        "Unused grant and bond entitlements from the past 10 years automatically catch up when you contribute."
+      ]
+    ],
+    "needs": [
+      "Approved Form T2201 (Disability Tax Credit Certificate)",
+      "RDSP account at an ESDC-authorized financial institution"
+    ],
+    "watch": [
+      "Under the 10-year assistance holdback rule, withdrawing even $1 from an RDSP requires repaying $3 of government grants/bonds received in the preceding 10 years."
+    ]
+  },
+  {
+    "slug": "home-accessibility-expenses-hatc",
+    "name": "Home accessibility expenses (HATC)",
+    "line": "Claim up to $20,000 in qualifying renovation expenses that allow a senior (65+) or a person eligible for the Disability Tax Credit to be mobile, gain access, or reduce the risk of harm inside their home.",
+    "c": "home",
+    "f": "home retired dtc",
+    "k": "Credit",
+    "h": "Y",
+    "d": "D",
+    "b": 2800,
+    "basis": "14% on $20,000 of renovations (double-claimable with METC)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.041 · Line 31285",
+    "srcTitle": "CRA Line 31285 — Home accessibility expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31285-home-accessibility-expenses.html",
+    "steps": [
+      [
+        "Complete the accessibility renovation in the calendar year",
+        "Includes walk-in tubs, wheel-in showers, ramps, widened doorways, grab bars, non-slip flooring and professional electrician/plumber/carpenter labour."
+      ],
+      [
+        "Double-claim qualifying costs on both Line 31285 and Line 33099",
+        "The CRA explicitly allows expenses that qualify as both HATC and medical expenses (METC) to be claimed on both lines on the same return."
+      ],
+      [
+        "Complete the Federal Worksheet chart for Line 31285",
+        "Total claims across all claimants for the same dwelling cannot exceed $20,000."
+      ]
+    ],
+    "needs": [
+      "Detailed contractor invoices showing GST/HST registration numbers and work dates",
+      "Building permits and materials receipts"
+    ],
+    "watch": [
+      "Routine repairs, household appliances, hot tubs, and home-entertainment devices are excluded."
+    ]
+  },
+  {
+    "slug": "adoption-expenses-credit",
+    "name": "Adoption expenses tax credit ($19,580 max)",
+    "line": "Claim up to $19,580 per child in the tax year an adoption is finalized, covering licensed adoption agency fees, court and legal expenses, mandatory parent travel, and foreign document translation.",
+    "c": "family",
+    "f": "kids",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 2741,
+    "basis": "14% on $19,580 federal max",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.01 · Line 31300",
+    "srcTitle": "CRA Line 31300 — Adoption expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31300-adoption-expenses.html",
+    "steps": [
+      [
+        "Track all costs from the start of the adoption period",
+        "The adoption period begins when you apply to register with a provincial ministry or Canadian adoption agency (or when a court application is filed) and ends when the adoption order is issued."
+      ],
+      [
+        "Wait until the tax year the adoption order is finalized",
+        "All accumulated expenses are claimed together in the tax year the adoption period ends."
+      ],
+      [
+        "Enter up to $19,580 on Line 31300 and claim your provincial credit on Line 58330",
+        "Two adoptive parents can split the claim in whatever proportion works best."
+      ]
+    ],
+    "needs": [
+      "Final adoption order or provincial recognition certificate",
+      "Receipts for agency, legal, immigration and travel expenses"
+    ],
+    "watch": [
+      "You cannot claim adoption expenses in an earlier tax year before the adoption is legally finalized."
+    ]
+  },
+  {
+    "slug": "northern-residents-deductions",
+    "name": "Northern residents residency & travel deductions",
+    "line": "If you lived in a prescribed northern zone (Zone A) for at least 6 consecutive months, deduct $11.00/day basic residency plus $11.00/day additional residency ($22.00/day = $8,030/yr) on Line 25500, plus two personal travel trips.",
+    "c": "move",
+    "f": "north job biz",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "A",
+    "b": 2650,
+    "basis": "at 33% on $8,030 Zone A residency deduction",
+    "n": false,
+    "s": "open",
+    "l": 110,
+    "law": "ITA s. 110.7 · Line 25500 · Form T2222",
+    "srcTitle": "CRA Line 25500 — Northern residents deductions (Form T2222)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "steps": [
+      [
+        "Live in a prescribed Northern Zone (Zone A) or Intermediate Zone (Zone B) for 6+ consecutive months",
+        "The 6-month period can begin or end in the tax year."
+      ],
+      [
+        "Claim the $11/day additional residency amount if nobody else in your dwelling claims the basic residency amount",
+        "If you are the only claimant for your household, you double your daily rate from $11.00 to $22.00 in Zone A ($11.00 total in Zone B)."
+      ],
+      [
+        "Claim up to two non-medical personal trips using the $1,200 standard amount or Box 32 employer travel benefits",
+        "Complete Form T2222 and enter the deduction on Line 25500."
+      ]
+    ],
+    "needs": [
+      "Form T2222 (Northern Residents Deductions)",
+      "Travel receipts and lowest return airfare quotes for the travel component"
+    ],
+    "watch": [
+      "If two spouses in the same house both claim the $11/day basic residency amount, neither can claim the $11/day additional residency amount."
+    ]
+  },
+  {
+    "slug": "fhsa-first-home-savings-account",
+    "name": "First Home Savings Account (FHSA)",
+    "line": "Put up to $8,000 a year ($40,000 lifetime) into an FHSA by December 31: it deducts from your top-bracket income like an RRSP on Line 20805 and comes out 100% tax-free like a TFSA when you buy a first home.",
+    "c": "ret",
+    "f": "fhsa job biz inv",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 2640,
+    "basis": "on $8,000 annual room at 33% (up to $5,280 with carry-forward)",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146.6 · Line 20805 · Schedule 15",
+    "srcTitle": "CRA — Make the most of your First Home Savings Account (FHSA)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/make-most-your-first-home-savings-account.html",
+    "steps": [
+      [
+        "Open your first FHSA before December 31 to start the clock",
+        "Unlike a TFSA, your $8,000 participation room only starts accumulating in the calendar year you officially open an FHSA."
+      ],
+      [
+        "Contribute up to $8,000 by December 31 (no 60-day grace period)",
+        "Unlike an RRSP, FHSA contributions made in January or February do NOT count for the prior tax year."
+      ],
+      [
+        "File Schedule 15 even if you only opened the account with $0",
+        "Reporting the opening on Schedule 15 registers your $8,000 carry-forward room with the CRA."
+      ]
+    ],
+    "needs": [
+      "FHSA account opened by December 31",
+      "T4FHSA slip and Schedule 15"
+    ],
+    "watch": [
+      "There is no March 2 grace period—contributions must clear by December 31.",
+      "If you never buy a home within 15 years (or by age 71), you can transfer the entire FHSA balance into your RRSP or RRIF tax-free without using any RRSP contribution room."
+    ]
+  },
+  {
+    "slug": "canada-training-credit",
+    "name": "Canada Training Credit (CTC)",
+    "line": "Workers aged 26 to 65 accumulate $250 a year in Canada Training Credit Limit (up to $5,000 lifetime) and can claim 50% of eligible post-secondary tuition or occupational exam fees as a cash-back refundable credit on Line 45350.",
+    "c": "pay",
+    "f": "job student",
+    "k": "Refundable credit",
+    "h": "Y",
+    "d": "D",
+    "b": 2500,
+    "basis": "up to $5,000 lifetime CTCL (50% of tuition refunded)",
+    "n": false,
+    "s": "open",
+    "l": 122,
+    "law": "ITA s. 122.91 · Line 45350 · Schedule 11",
+    "srcTitle": "CRA Line 45350 — Canada training credit (CTC)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html",
+    "steps": [
+      [
+        "Check your Canada Training Credit Limit (CTCL) on your latest Notice of Assessment",
+        "You accumulate $250/year automatically when you file a return and meet the working income and age (26–65) criteria."
+      ],
+      [
+        "Take an eligible course at a Canadian college, university or ESDC-certified institution",
+        "Obtain Form T2202 (Tuition and Enrolment Certificate) from the school."
+      ],
+      [
+        "Complete Schedule 11 to claim 50% as a refundable CTC on Line 45350 and the rest on Line 32300",
+        "The CTC reduces your remaining tuition eligible for the Line 32300 non-refundable credit dollar-for-dollar."
+      ]
+    ],
+    "needs": [
+      "Form T2202 from an eligible Canadian institution",
+      "Schedule 11 and Notice of Assessment CTCL figure"
+    ],
+    "watch": [
+      "Foreign universities outside Canada do not qualify for the Canada Training Credit even if they qualify for the regular Line 32300 tuition credit."
+    ]
+  },
+  {
+    "slug": "basic-personal-amount-bpa",
+    "name": "Basic Personal Amount ($16,452 in 2026)",
+    "line": "Every Canadian tax resident claims the Basic Personal Amount on Line 30000, shielding the first $16,452 of 2026 income from federal tax ($16,129 in 2025), plus your provincial Basic Personal Amount on Line 58040.",
+    "c": "basics",
+    "f": "all",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 2303,
+    "basis": "14.0% on $16,452 2026 federal BPA",
+    "n": true,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118(1)(c) · Line 30000",
+    "srcTitle": "CRA Line 30000 — Basic personal amount & T4032 2026 Indexing",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html",
+    "steps": [
+      [
+        "Claim $16,452 in 2026 ($16,129 in 2025) if your net income is below the 29% bracket threshold",
+        "In 2026, the enhanced portion phases down between $181,440 and $258,482 to a minimum BPA of $14,829 ($14,538 in 2025)."
+      ],
+      [
+        "Claim your provincial BPA on Form 428 Line 58040",
+        "Ranges from $11,067 in NL and $12,989 in Ontario (2026) up to $22,323 in Alberta."
+      ]
+    ],
+    "needs": [
+      "T1 General Step 5 (Line 30000) and Form 428 (Line 58040)"
+    ],
+    "watch": [
+      "Newcomers who immigrated or emigrated mid-year must prorate the Basic Personal Amount by the number of days resident in Canada."
+    ]
+  },
+  {
+    "slug": "spouse-or-eligible-dependant-amount",
+    "name": "Spouse, common-law partner or eligible dependant amount",
+    "line": "If you supported a spouse or common-law partner (Line 30300) or as a single parent supported a child or relative in your home (Line 30400), claim up to $16,452 in 2026 ($16,129 in 2025) less their net income.",
+    "c": "family",
+    "f": "kids dtc",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 2303,
+    "basis": "14.0% on $16,452 max claim",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118(1)(a),(b) · Line 30300 / 30400 · Schedule 5",
+    "srcTitle": "CRA Line 30400 — Amount for an eligible dependant",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+    "steps": [
+      [
+        "Complete Schedule 5",
+        "Subtract your spouse’s or eligible dependant’s net income (Line 23600) from the maximum $16,452 (2026) / $16,129 (2025) base."
+      ],
+      [
+        "Add the $2,687 Canada Caregiver supplement if the spouse or dependant is infirm",
+        "If they have a physical or mental infirmity, Schedule 5 increases the base amount."
+      ],
+      [
+        "Enter on Line 30300 or Line 30400",
+        "Only one Line 30400 claim is permitted per household."
+      ]
+    ],
+    "needs": [
+      "Schedule 5 (Amounts for Spouse or Common-Law Partner and Dependants)",
+      "Dependant's exact net income on Line 23600"
+    ],
+    "watch": [
+      "If you are legally required to pay child support for a child, you generally cannot claim Line 30400 for that child unless shared custody agreement rules are met."
+    ]
+  },
+  {
+    "slug": "disability-tax-credit-dtc",
+    "name": "Disability Tax Credit (DTC) & child supplement",
+    "line": "Worth $10,138 for an adult (18+) on Line 31600, or up to $16,052 for a child under 18 (including the $5,914 child supplement), transferable to a supporting parent or spouse on Line 31800 or 32600—and retroactive up to 10 years.",
+    "c": "health",
+    "f": "dtc kids retired",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 2247,
+    "basis": "14% on $16,052 (child under 18) or $1,419 (adult $10,138)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.3 · Line 31600 / 31800 · Form T2201",
+    "srcTitle": "CRA — Claiming the Disability Tax Credit (DTC)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html",
+    "steps": [
+      [
+        "Submit Form T2201 certified by a medical practitioner",
+        "Doctors, nurse practitioners, optometrists, audiologists, occupational therapists, physiotherapists, psychologists and speech-language pathologists can certify within their scope."
+      ],
+      [
+        "Check the box on Form T2201 asking the CRA to adjust up to 10 prior tax years",
+        "If the impairment started in an earlier year, the CRA automatically reassesses up to 10 prior years and issues a lump-sum refund."
+      ],
+      [
+        "Claim on Line 31600 or transfer unused amounts on Line 31800 / 32600",
+        "Approval also unlocks the RDSP ($90,000 grants/bonds), Canada Disability Benefit, HATC and MHRTC."
+      ]
+    ],
+    "needs": [
+      "CRA-approved Form T2201 (Disability Tax Credit Certificate)",
+      "Federal Worksheet for Line 31600 / 31800"
+    ],
+    "watch": [
+      "Claiming child care expenses (Line 21400) or attendant care expenses (Line 33099) for a child under 18 reduces the $5,914 DTC child supplement dollar-for-dollar."
+    ]
+  },
+  {
+    "slug": "canada-workers-benefit-cwb",
+    "name": "Canada Workers Benefit (CWB) refundable credit",
+    "line": "A refundable tax credit on Line 45300 (Schedule 6) boosting take-home pay for low- and modest-income working individuals and families, with 50% paid automatically in advance quarterly installments (ACWB).",
+    "c": "pay",
+    "f": "job biz",
+    "k": "Refundable credit",
+    "h": "Y",
+    "d": "A",
+    "b": 1590,
+    "basis": "refundable credit on Schedule 6 (higher for families & DTC)",
+    "n": false,
+    "s": "open",
+    "l": 122,
+    "law": "ITA s. 122.7 · Line 45300 · Schedule 6",
+    "srcTitle": "CRA Line 45300 — Canada workers benefit (CWB)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html",
+    "steps": [
+      [
+        "Earn at least $3,000 of working income and be aged 19+ on December 31",
+        "Must be a resident of Canada throughout the year and not enrolled as a full-time student for more than 13 weeks (unless you have an eligible dependant)."
+      ],
+      [
+        "Complete Schedule 6 with your T1 return",
+        "Also claim the CWB disability supplement on Schedule 6 if you are approved for the Disability Tax Credit."
+      ]
+    ],
+    "needs": [
+      "Schedule 6 (Canada Workers Benefit)",
+      "Form RC210 slip if you received Advance Canada Workers Benefit payments"
+    ],
+    "watch": [
+      "Full-time post-secondary students (>13 weeks) without an eligible dependant are ineligible for the CWB."
+    ]
+  },
+  {
+    "slug": "eligible-medical-expenses-metc",
+    "name": "Pool 12 months of medical expenses on the lower-income spouse",
+    "line": "Claim unreimbursed dental, vision, prescriptions, therapy, laser eye surgery, fertility treatments and travel (>40 km) paid in any 12-month period ending in the tax year that exceed the lesser of 3% of net income or $2,834.",
+    "c": "health",
+    "f": "job biz kids retired dtc",
+    "k": "Credit",
+    "h": "Y",
+    "d": "D",
+    "b": 1423,
+    "basis": "illustratively on $13,000 of family medical costs",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.2 · Lines 33099 & 33199",
+    "srcTitle": "CRA Lines 33099 and 33199 — Eligible medical expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "steps": [
+      [
+        "Pick the best 12-month window ending in 2025/2026",
+        "You don't have to use January 1 to December 31—any 12-month window ending in the tax year (e.g., June 15 to June 14) works as long as expenses weren't claimed last year."
+      ],
+      [
+        "Claim all family medical expenses on the spouse with lower net income",
+        "Because the deductible floor is the lesser of 3% of Line 23600 net income or $2,834, the spouse earning $45,000 only loses $1,350 to the threshold instead of $2,834."
+      ],
+      [
+        "Include premiums paid to your private health/dental plan through payroll",
+        "Box 85 on your T4 slip (employee-paid private health services plan premiums) counts as an eligible medical expense on Line 33099."
+      ]
+    ],
+    "needs": [
+      "Pharmacy and practitioner receipts + annual insurance EOB summary",
+      "T4 Box 85 figure"
+    ],
+    "watch": [
+      "Over-the-counter vitamins, gym memberships and purely cosmetic procedures are not eligible medical expenses."
+    ]
+  },
+  {
+    "slug": "home-buyers-amount-line-31270",
+    "name": "Home Buyers’ Amount ($10,000 claim on Line 31270)",
+    "line": "Claim $10,000 on Line 31270 (doubled from the old $5,000 amount) in the year you or your spouse buy a qualifying first home—or any qualifying home if you are eligible for the Disability Tax Credit.",
+    "c": "home",
+    "f": "fhsa home dtc",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 1400,
+    "basis": "14.0% on $10,000 claim ($1,450 in 2025)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.05 · Line 31270",
+    "srcTitle": "CRA Line 31270 — Home buyers' amount",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html",
+    "steps": [
+      [
+        "Confirm you did not live in an owned home in the year of purchase or the 4 prior years",
+        "If you are claiming for a person eligible for the Disability Tax Credit, the 4-year first-time buyer test does not apply."
+      ],
+      [
+        "Enter $10,000 on Line 31270 (or split between spouses)",
+        "Your combined claim with a spouse or common-law partner cannot exceed $10,000."
+      ]
+    ],
+    "needs": [
+      "Home purchase closing documents (kept on file in case of CRA review)"
+    ],
+    "watch": [
+      "You must intend to occupy the home as your principal place of residence no later than one year after buying it."
+    ]
+  },
+  {
+    "slug": "age-amount-line-30100",
+    "name": "The Age Amount at 65 ($9,028 claim)",
+    "line": "If you were 65 or older on December 31, claim up to $9,028 on Line 30100; if your income is too low to use it all, transfer the unused credit to your spouse on Schedule 2 (Line 32600).",
+    "c": "basics",
+    "f": "retired",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 1264,
+    "basis": "14% on $9,028 max claim ($1,309 in 2025)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118(2) · Line 30100",
+    "srcTitle": "CRA Line 30100 — Age amount",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html",
+    "steps": [
+      [
+        "Check your net income on Line 23600",
+        "The full $9,028 is reduced by 15% of net income exceeding the federal threshold on the Federal Worksheet."
+      ],
+      [
+        "Use pension splitting (Form T1032) to keep net income below the Age Amount clawback zone",
+        "Shifting eligible pension income to a lower-income spouse can preserve both the Age Amount and Old Age Security (OAS)."
+      ]
+    ],
+    "needs": [
+      "Federal Worksheet for Line 30100",
+      "Schedule 2 if transferring unused Age Amount to your spouse"
+    ],
+    "watch": [
+      "Any RRSP withdrawal or capital gain that raises Line 23600 in the clawback range costs an extra 15 cents of Age Amount per dollar."
+    ]
+  },
+  {
+    "slug": "canada-caregiver-amount",
+    "name": "Canada Caregiver Amount ($8,601 adult / $2,687 child)",
+    "line": "Claim up to $8,601 on Line 30450 for each infirm adult dependant (parent, grandparent, adult child, sibling, aunt or uncle) or $2,687 on Line 30500 for each infirm child under 18.",
+    "c": "family",
+    "f": "dtc kids",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 1204,
+    "basis": "14% on $8,601 infirm adult dependant amount",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118(1)(d) · Lines 30425, 30450 & 30500 · Schedule 5",
+    "srcTitle": "CRA — Canada caregiver credit",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html",
+    "steps": [
+      [
+        "Obtain a medical practitioner's signed note or rely on an approved Form T2201",
+        "You do not need full DTC approval to claim the Canada Caregiver Amount—a signed doctor’s note confirming when the infirmity began and that the person depends on you suffices."
+      ],
+      [
+        "Complete Schedule 5 for each infirm dependant",
+        "For an adult dependant (Line 30450), the $8,601 reduces dollar-for-dollar once their net income exceeds the CRA threshold (vanishing at $26,562)."
+      ]
+    ],
+    "needs": [
+      "Schedule 5",
+      "Signed statement from a medical practitioner (or approved Form T2201 on file)"
+    ],
+    "watch": [
+      "You cannot claim Line 30450 for a parent or grandparent who is healthy simply because they live with you—they must have a physical or mental infirmity."
+    ]
+  },
+  {
+    "slug": "volunteer-firefighters-search-and-rescue",
+    "name": "Volunteer firefighters’ & search and rescue amount ($6,000)",
+    "line": "Doubled from $3,000 to $6,000: if you completed at least 200 hours of eligible volunteer firefighting or search-and-rescue services during the year, claim $6,000 on Line 31220 or Line 31240.",
+    "c": "pay",
+    "f": "trades job",
+    "k": "Credit",
+    "h": "Y",
+    "d": "D",
+    "b": 840,
+    "basis": "14% on $6,000 claim ($870 in 2025)",
+    "n": true,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.06, 118.07 · Line 31220 / 31240",
+    "srcTitle": "CRA Line 31220 & Line 31240 — Volunteer firefighters' and search and rescue volunteers' amount",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html",
+    "steps": [
+      [
+        "Log at least 200 eligible volunteer hours by December 31",
+        "You can combine hours from both volunteer firefighting and search-and-rescue to reach the 200-hour threshold."
+      ],
+      [
+        "Choose between the $6,000 credit or the $1,000 T4 Box 87 honorarium exemption",
+        "If you claim the $6,000 credit on Line 31220/31240, any tax-exempt emergency volunteer honorarium in Box 87 of your T4 must be added back to Line 10100."
+      ],
+      [
+        "Also claim your provincial credit on Form 428",
+        "Manitoba ($6,000), New Brunswick ($5,000), BC ($3,000), NS, NL, PE, SK and NU provide an additional provincial credit."
+      ]
+    ],
+    "needs": [
+      "Written certification of 200+ hours from the fire chief or search-and-rescue coordinator"
+    ],
+    "watch": [
+      "You can claim either Line 31220 or Line 31240 in a year, never both."
+    ]
+  },
+  {
+    "slug": "charitable-donations-in-kind-securities",
+    "name": "Donate appreciated public stocks in kind to charity (0% capital gain)",
+    "line": "When you donate publicly traded shares, ETFs or mutual funds directly in kind to a registered charity, the capital gains inclusion rate drops to 0% AND you get a donation tax receipt on Line 34900 (29% or 33% federally over $200) for the full market value.",
+    "c": "give",
+    "f": "give inv highearner",
+    "k": "Credit",
+    "h": "Y",
+    "d": "D",
+    "b": 792,
+    "basis": "per $2,500 donated (29%/33% credit + 0% capital gain)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.1, 38(a.1) · Line 34900 · Schedule 9",
+    "srcTitle": "CRA Line 34900 — Donations and gifts",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts.html",
+    "steps": [
+      [
+        "Transfer the securities in kind—never sell for cash first",
+        "Use the charity’s broker transfer form (or CanadaHelps) to transfer shares directly from your non-registered brokerage account before December 31."
+      ],
+      [
+        "Combine both spouses’ donation receipts on one return",
+        "Pool up to 5 years of unclaimed receipts on one return so more of your gift clears the first-$200 threshold and earns the 29% or 33% federal credit rate."
+      ],
+      [
+        "Report the 0% inclusion gift on Form T1170 and Schedule 9",
+        "You can claim charitable donations up to 75% of your net income (100% in the year of death)."
+      ]
+    ],
+    "needs": [
+      "Official charitable tax receipt with CRA registration number (RR0001)",
+      "Form T1170 (Capital Gains on Gifts of Certain Capital Property) & Schedule 9"
+    ],
+    "watch": [
+      "Large in-kind securities donations have a 30% capital gains inclusion under the modernized Alternative Minimum Tax (AMT) if your total income exceeds the $177,882+ AMT exemption."
+    ]
+  },
+  {
+    "slug": "other-employment-expenses-t2200",
+    "name": "Home office, employment expenses & tradespersons’ tools (Line 22900)",
+    "line": "With a signed Form T2200 from your employer, deduct your workspace-in-the-home share of utilities, maintenance and rent (plus property tax and insurance for commissioned employees) and certified tradesperson or apprentice mechanic tools.",
+    "c": "pay",
+    "f": "job trades",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 594,
+    "basis": "illustratively at 33% on $1,800 of T777 expenses",
+    "n": false,
+    "s": "open",
+    "l": 8,
+    "law": "ITA s. 8(1)(i),(m),(s) · Line 22900 · Form T777",
+    "srcTitle": "CRA Line 22900 — Other employment expenses & Guide T4044",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "steps": [
+      [
+        "Get Form T2200 signed by your employer",
+        "You must have worked from home more than 50% of the time for at least 4 consecutive weeks, or use the workspace exclusively to meet clients on a regular basis."
+      ],
+      [
+        "Calculate your workspace square-footage percentage on Form T777",
+        "Prorate heat, electricity, water, home internet access fees, maintenance and office supplies by your workspace floor area and work hours."
+      ],
+      [
+        "Also claim the Employee GST/HST Rebate on Line 45700 (Form GST370)",
+        "Refunds the 5% GST or 13%/15% HST embedded in the employment expenses you deducted on Line 22900."
+      ]
+    ],
+    "needs": [
+      "Signed Form T2200 from your employer",
+      "Form T777 (Statement of Employment Expenses) and Form GST370"
+    ],
+    "watch": [
+      "Salaried employees can never deduct mortgage interest, property taxes, home insurance or furniture/monitors—only commissioned employees can deduct property tax and home insurance."
+    ]
+  },
+  {
+    "slug": "resp-canada-education-savings-grant",
+    "name": "RESP 20% Canada Education Savings Grant ($500/yr free match)",
+    "line": "Contribute $2,500 a year per child to a Registered Education Savings Plan by December 31 to get a $500 federal grant (20% CESG, or up to $1,000/yr when catching up on unused years), up to $7,200 in lifetime grant and a $50,000 contribution cap.",
+    "c": "ret",
+    "f": "kids student",
+    "k": "Grant",
+    "h": "Y",
+    "d": "D",
+    "b": 500,
+    "basis": "20% federal match on $2,500 ($1,000/yr with catch-up)",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146.1 · Canada Education Savings Act",
+    "srcTitle": "Canada.ca — Canada Education Savings Grant (CESG)",
+    "srcUrl": "https://www.canada.ca/en/services/benefits/education/education-savings.html",
+    "steps": [
+      [
+        "Get a SIN for your child and open an RESP",
+        "Even with $0 contributed, lower-income families automatically receive the $500 + $100/yr Canada Learning Bond (CLB) up to $2,000."
+      ],
+      [
+        "Contribute $2,500 by December 31 (or $5,000 if you have carry-forward room)",
+        "You can catch up one missed year of CESG at a time—contributing $5,000 triggers the maximum $1,000 annual grant payout."
+      ],
+      [
+        "Withdraw Educational Assistance Payments (EAPs) in the student’s hands first",
+        "When your child enters college or university, withdraw the taxable grant and investment growth (EAPs) first while the student’s $16,452 Basic Personal Amount and tuition credits wipe out the tax."
+      ]
+    ],
+    "needs": [
+      "Child's Social Insurance Number (SIN)",
+      "RESP account with CESG application form (SDE 0093)"
+    ],
+    "watch": [
+      "For a teenager turning 16 or 17, they only qualify for CESG if at least $2,000 total (or $100/year in any 4 prior years) was contributed to their RESP before the end of the year they turned 15."
+    ]
+  },
+  {
+    "slug": "cpp-enhanced-contributions-deduction",
+    "name": "CPP/QPP enhanced & CPP2 contributions deduction (Line 22215)",
+    "line": "While base CPP gets a 14% credit on Line 30800, your first- and second-additional enhanced CPP contributions (including 2026’s 4% CPP2 up to $416 on earnings between YMPE $74,600 and YAMPE $85,000) are 100% deductible from income on Line 22215.",
+    "c": "pay",
+    "f": "job biz",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "A",
+    "b": 372,
+    "basis": "at 33% on $1,127 max 2026 enhanced CPP + CPP2",
+    "n": true,
+    "s": "open",
+    "l": 60,
+    "law": "ITA s. 60(e.1) · Line 22215 · Schedule 8",
+    "srcTitle": "CRA T4032 2026 Payroll Deductions — YMPE $74,600 & YAMPE $85,000 (CPP2 $416)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "steps": [
+      [
+        "Enter Box 16 (CPP) and Box 16A (CPP2) from your T4 slip onto Schedule 8",
+        "Schedule 8 automatically separates your base CPP credit (Line 30800) from your enhanced CPP deduction (Line 22215)."
+      ],
+      [
+        "Reclaim any CPP/EI overpayment on Line 44800 / Line 45000 if you changed jobs mid-year",
+        "If two employers both withheld CPP or EI in the same year, Schedule 8 refunds every dollar of excess withholding directly on your T1 return."
+      ]
+    ],
+    "needs": [
+      "T4 slip (Box 16 and Box 16A)",
+      "Schedule 8 (CPP Contributions and Overpayment)"
+    ],
+    "watch": [
+      "Self-employed earners pay both employee and employer shares on Schedule 8 and deduct 50% of base CPP plus 100% of enhanced CPP on Line 22200."
+    ]
+  },
+  {
+    "slug": "tfsa-tax-free-savings-account",
+    "name": "Max your TFSA ($7,000 in 2026; $109,000 cumulative)",
+    "line": "Add $7,000 of new room on January 1, 2026 (plus all unused room since 2009 and last year’s withdrawals). Every dollar of interest, dividends and capital gains is tax-free for life and never claws back OAS, GIS or the Canada Child Benefit.",
+    "c": "ret",
+    "f": "all",
+    "k": "Tax-free later",
+    "h": "Y",
+    "d": "any",
+    "b": 347,
+    "basis": "Year-1 tax saved on 5% yield on $21,000; compounds tax-free",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146.2 · TFSA",
+    "srcTitle": "CRA — Calculate your TFSA contribution room (2026 limit: $7,000)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+    "steps": [
+      [
+        "Verify your true room against your own records before relying on CRA My Account",
+        "Financial institutions don’t report 2025 TFSA transactions to the CRA until spring 2026, so check your own deposits first."
+      ],
+      [
+        "Take planned TFSA withdrawals in late December rather than January",
+        "A withdrawal on December 28 is added back to your TFSA contribution room 4 days later on January 1; a withdrawal on January 2 waits 364 days."
+      ],
+      [
+        "Name your spouse as 'Successor Holder' rather than merely 'Beneficiary'",
+        "A Successor Holder designation lets your spouse take over your entire TFSA tax-free on death without using their own TFSA room."
+      ]
+    ],
+    "needs": [
+      "Canadian residency and age 18+ with a valid SIN"
+    ],
+    "watch": [
+      "Re-contributing a withdrawal in the same calendar year without spare room triggers a 1% per month over-contribution penalty.",
+      "Transferring a losing stock in kind from a non-registered account into your TFSA permanently denies the capital loss under superficial loss rules."
+    ]
+  },
+  {
+    "slug": "union-and-professional-dues",
+    "name": "Annual union, professional or malpractice dues (Line 21200)",
+    "line": "100% income deduction for annual trade union dues (T4 Box 44), statutory professional college/board memberships (nurses, engineers, teachers, CPAs, lawyers, doctors), and mandatory professional liability insurance.",
+    "c": "pay",
+    "f": "job trades",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 314,
+    "basis": "at 33% on $950 of annual dues",
+    "n": false,
+    "s": "open",
+    "l": 8,
+    "law": "ITA s. 8(1)(i) · Line 21200",
+    "srcTitle": "CRA Line 21200 — Annual union, professional or like dues",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/employment-expenses-credits.html",
+    "steps": [
+      [
+        "Enter Box 44 from your T4 slip on Line 21200",
+        "Also add receipts for annual professional college dues you paid out of pocket that were not reimbursed by your employer."
+      ],
+      [
+        "Claim the GST/HST rebate on your dues via Form GST370 (Line 45700)",
+        "If you paid GST or HST on deductible union or professional dues, claim the tax back on Line 45700."
+      ]
+    ],
+    "needs": [
+      "T4 Box 44 or official annual receipt from your union or statutory professional college"
+    ],
+    "watch": [
+      "One-time initiation fees, entrance exam fees, and optional non-statutory association memberships are not deductible on Line 21200."
+    ]
+  },
+  {
+    "slug": "pension-income-amount-and-splitting",
+    "name": "Pension Income Amount ($2,000) & Form T1032 pension splitting",
+    "line": "Claim a credit on up to $2,000 of eligible pension, superannuation or age-65+ RRIF/annuity income on Line 31400—and elect on Form T1032 (Line 21000) to shift up to 50% of eligible pension income to your lower-bracket spouse so you BOTH get the $2,000 credit.",
+    "c": "ret",
+    "f": "retired",
+    "k": "Lower rate",
+    "h": "Y",
+    "d": "A",
+    "b": 280,
+    "basis": "14% on $2,000 ($560 for a couple + bracket & OAS savings)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118(3), 60.03 · Line 31400 & Line 21000 · Form T1032",
+    "srcTitle": "CRA Line 31400 — Pension income amount & Pension income splitting",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+    "steps": [
+      [
+        "Convert $14,000 of your RRSP to a RRIF at age 65 even if you’re still working",
+        "Once you turn 65, withdrawing $2,000 a year from a RRIF qualifies for the Line 31400 Pension Income Amount (making $2,000/yr virtually federal-tax-free)."
+      ],
+      [
+        "File Form T1032 jointly with your spouse to split up to 50% of eligible pension income",
+        "No cash actually changes hands—it is a paper tax election signed by both spouses each year."
+      ]
+    ],
+    "needs": [
+      "T4A or T4RIF slip showing eligible pension/annuity income",
+      "Form T1032 (Joint Election to Split Pension Income)"
+    ],
+    "watch": [
+      "CPP, QPP, Old Age Security (OAS) and normal lump-sum RRSP withdrawals do NOT qualify for the Line 31400 Pension Income Amount or Form T1032 splitting."
+    ]
+  },
+  {
+    "slug": "eligible-educator-school-supply-credit",
+    "name": "Eligible Educator School Supply Tax Credit (25% back)",
+    "line": "Certified elementary/secondary teachers and regulated early childhood educators get a 25% refundable credit on up to $1,000 of classroom consumables and prescribed durable goods (laptops, tablets, calculators, webcams, projectors, books and games).",
+    "c": "pay",
+    "f": "trades job",
+    "k": "Refundable credit",
+    "h": "Y",
+    "d": "D",
+    "b": 250,
+    "basis": "25% refundable credit on $1,000 of supplies",
+    "n": false,
+    "s": "open",
+    "l": 122,
+    "law": "ITA s. 122.9 · Lines 46800 & 46900",
+    "srcTitle": "CRA Line 46900 — Eligible educator school supply tax credit",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-46800-46900-eligible-educator-school-supply-tax-credit.html",
+    "steps": [
+      [
+        "Keep itemized store receipts for eligible teaching supplies bought by December 31",
+        "Includes classroom consumables and prescribed electronics (laptops, tablets, printers, projectors, webcams) if your employer did not make one available for use outside the classroom."
+      ],
+      [
+        "Enter total expenses (up to $1,000) on Line 46800 and 25% on Line 46900",
+        "Have your principal or child-care facility manager sign a written confirmation certificate to keep on file."
+      ]
+    ],
+    "needs": [
+      "Valid provincial teaching certificate or ECE diploma",
+      "Receipts and signed employer/principal confirmation letter"
+    ],
+    "watch": [
+      "The CRA frequently audits Line 46900 and requires a written certificate signed by your principal or employer confirming the items were used directly for students."
+    ]
+  },
+  {
+    "slug": "canada-employment-amount",
+    "name": "Canada Employment Amount ($1,471 on Line 31260)",
+    "line": "Every employee reporting T4 employment income on Line 10100 or 10400 claims up to $1,471 on Line 31260 with zero receipts required.",
+    "c": "pay",
+    "f": "job",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 206,
+    "basis": "14% on $1,471 claim amount ($213 in 2025)",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118(10) · Line 31260",
+    "srcTitle": "CRA Line 31260 — Canada employment amount",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31260-canada-employment-amount.html",
+    "steps": [
+      [
+        "Report your T4 employment income on Line 10100",
+        "Claim the lesser of $1,471 or your total employment income on Line 31260."
+      ]
+    ],
+    "needs": [
+      "T4 Statement of Remuneration Paid"
+    ],
+    "watch": [
+      "Self-employed business income on Form T2125 does not qualify unless you also paid yourself T4 salary from a corporation."
+    ]
+  },
+  {
+    "slug": "tuition-and-student-loan-interest",
+    "name": "Tuition credit (Line 32300), $5,000 parent transfer & student loan interest (Line 31900)",
+    "line": "Claim post-secondary tuition and examination fees on Schedule 11 (transferring up to $5,000 to a parent, grandparent or spouse on Line 32400/32600 or carrying forward indefinitely) and claim federal/provincial government student loan interest on Line 31900.",
+    "c": "family",
+    "f": "student kids",
+    "k": "Credit",
+    "h": "Y",
+    "d": "A",
+    "b": 0,
+    "basis": "14% of all eligible tuition & government student loan interest",
+    "n": false,
+    "s": "open",
+    "l": 118,
+    "law": "ITA s. 118.5, 118.62 · Lines 32300, 32400 & 31900 · Schedule 11",
+    "srcTitle": "CRA — Education deductions and credits (Lines 31900, 32300, 32400)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/education-deductions.html",
+    "steps": [
+      [
+        "File the student’s T1 return with Schedule 11 first",
+        "Even if the student owes $0 tax, tuition must be used to reduce the student’s own federal tax to zero before transferring up to $5,000 (less what the student used) to a parent or spouse."
+      ],
+      [
+        "Carry forward government student loan interest up to 5 years on Line 31900",
+        "Only official Canada Student Loans and provincial government student loans qualify on Line 31900."
+      ]
+    ],
+    "needs": [
+      "Form T2202 (or TL11A for foreign universities) signed on the back for transfers",
+      "Annual government student loan interest statement"
+    ],
+    "watch": [
+      "Consolidating a government student loan into a private bank line of credit permanently destroys your right to claim Line 31900 student loan interest."
+    ]
+  },
+  {
+    "slug": "moving-expenses-40km-closer",
+    "name": "Moving expenses deduction (40 km closer to work or school)",
+    "line": "If you moved at least 40 kilometres closer to a new job, business location or full-time post-secondary program, deduct movers, travel, 15 days of meals/lodging, lease cancellation fees, and old-home real estate commissions on Line 21900.",
+    "c": "move",
+    "f": "moving job biz student",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "A",
+    "b": 0,
+    "basis": "Deducts against income earned at the new location",
+    "n": false,
+    "s": "open",
+    "l": 62,
+    "law": "ITA s. 62 · Line 21900 · Form T1-M",
+    "srcTitle": "CRA Line 21900 — Moving expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/education-deductions.html",
+    "steps": [
+      [
+        "Measure the shortest public road route",
+        "Your new home must be at least 40 kilometres closer (by shortest normal public road route) to your new workplace or campus than your old home was."
+      ],
+      [
+        "Complete Form T1-M using either detailed receipts or the simplified per-km/per-meal method",
+        "Include realtor commissions and legal fees to sell your old home, plus legal fees and land transfer tax to buy your new home (if you sold your old home)."
+      ],
+      [
+        "Carry forward excess moving expenses to next year",
+        "Moving expenses can only be deducted against net income earned at the new job/business (or taxable scholarships for students); any unused portion carries forward to the next year."
+      ]
+    ],
+    "needs": [
+      "Form T1-M (Moving Expenses Deduction)",
+      "Moving company invoices and real estate closing statements"
+    ],
+    "watch": [
+      "If you move in November or December and earn less at the new job in that calendar year than your moving bill, be sure to carry the unused balance forward to next year’s Line 21900."
+    ]
+  },
+  {
+    "slug": "carrying-charges-and-investment-loan-interest",
+    "name": "Deduct investment loan interest & management fees (Line 22100)",
+    "line": "Deduct interest paid on money borrowed to earn non-registered investment income (dividends or interest, including the Smith Manoeuvre) and fee-based non-registered investment counsel fees on Line 22100.",
+    "c": "inv",
+    "f": "inv highearner",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 0,
+    "basis": "100% deductible against top-bracket income",
+    "n": false,
+    "s": "open",
+    "l": 20,
+    "law": "ITA s. 20(1)(c), 20(1)(bb) · Line 22100",
+    "srcTitle": "CRA Line 22100 — Carrying charges, interest expenses and other expenses",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html",
+    "steps": [
+      [
+        "Keep a clean borrowed-money paper trail",
+        "Trace borrowed funds directly from the credit line into income-producing non-registered stocks, dividend ETFs or rental properties—never mix personal spending in the same loan sub-account."
+      ],
+      [
+        "Verify the investments have a reasonable expectation of paying dividends or interest",
+        "Investments that can only ever produce capital gains (and explicitly prohibit dividends) do not qualify under ITA s. 20(1)(c)."
+      ]
+    ],
+    "needs": [
+      "Annual investment loan interest statement and fee-based advisory summary"
+    ],
+    "watch": [
+      "Interest on money borrowed to contribute to an RRSP, TFSA, FHSA or RESP is NEVER tax-deductible.",
+      "Return-of-capital (ROC) distributions spent on personal living reduce the deductible percentage of your investment loan."
+    ]
+  },
+  {
+    "slug": "tax-loss-selling-and-3-year-carryback",
+    "name": "Year-end tax-loss selling & 3-year capital loss carryback (Form T1A)",
+    "line": "Sell losing non-registered positions before the final December T+1 settlement date to offset this year’s capital gains—or file Form T1A to carry net capital losses back 3 years (Line 25300) and get a refund of prior capital gains tax.",
+    "c": "inv",
+    "f": "inv highearner",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 0,
+    "basis": "Offsets capital gains this year, 3 years back, or forever forward",
+    "n": false,
+    "s": "open",
+    "l": 111,
+    "law": "ITA s. 111(1)(b), 40(2)(g)(i) · Line 25300 · Form T1A",
+    "srcTitle": "CRA — Capital losses and deductions (Form T1A Request for Loss Carryback)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "steps": [
+      [
+        "Execute trades at least 1 business day before December 31 (T+1 settlement)",
+        "A trade must settle in the current calendar year to count for this year’s Schedule 3."
+      ],
+      [
+        "Respect the 30-day superficial loss window across ALL affiliated accounts",
+        "Neither you, your spouse, nor a corporation you control can buy the identical security (inside a TFSA, RRSP, FHSA or non-registered account) within 30 calendar days before or after the sale."
+      ],
+      [
+        "Attach Form T1A to carry unused net capital losses back 3 tax years",
+        "Refunds tax paid on capital gains in any of the 3 preceding tax years."
+      ]
+    ],
+    "needs": [
+      "Schedule 3 and Form T1A (Request for Loss Carryback)",
+      "Adjusted Cost Base (ACB) tracking across all brokerages"
+    ],
+    "watch": [
+      "Buying two different ETFs that track the exact same underlying index (e.g., two S&P 500 ETFs) within 30 days is treated by the CRA as 'identical property' and triggers the superficial loss denial."
+    ]
+  },
+  {
+    "slug": "digital-news-subscription-tax-credit",
+    "name": "Digital news subscription tax credit (Line 31350)",
+    "line": "Let individuals claim 15% on up to $500 of qualifying Canadian digital news subscriptions between 2020 and 2024, and ended after the 2024 tax year.",
+    "c": "basics",
+    "f": "all",
+    "k": "Credit",
+    "h": "Y",
+    "d": "",
+    "b": 0,
+    "basis": "",
+    "n": false,
+    "s": "ended",
+    "l": 118,
+    "law": "ITA s. 118.02 · Line 31350",
+    "srcTitle": "CRA Line 31350 — Digital news subscription expenses (Ended after 2024)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html",
+    "steps": [
+      [
+        "Ended after the 2024 tax year",
+        "Can still be claimed on an amended 2020–2024 return via T1-ADJ."
+      ]
+    ],
+    "needs": [
+      "2020–2024 qualifying digital news receipts"
+    ],
+    "watch": [
+      "Not available on 2025 or 2026 T1 returns."
+    ]
+  },
+  {
+    "slug": "home-office-temporary-flat-rate-method",
+    "name": "Home office $2/day temporary flat rate method ($500 max)",
+    "line": "Allowed employees working from home during 2020, 2021 and 2022 to deduct $2 per work day without a Form T2200; ended after 2022 and now requires a signed Form T2200 and detailed T777 calculation.",
+    "c": "pay",
+    "f": "job",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "",
+    "b": 0,
+    "basis": "",
+    "n": false,
+    "s": "ended",
+    "l": 8,
+    "law": "ITA s. 8(1)(i) · Line 22900",
+    "srcTitle": "CRA Line 22900 — Home office expenses for employees",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "steps": [
+      [
+        "Use the detailed Form T2200 method instead",
+        "Ask your employer for a signed Form T2200 and calculate actual prorated home-office expenses on Form T777."
+      ]
+    ],
+    "needs": [
+      "Form T2200 and Form T777"
+    ],
+    "watch": [
+      "The $2/day flat rate is closed for 2023 and subsequent tax years."
+    ]
+  },
+  {
+    "slug": "canada-greener-homes-grant",
+    "name": "Canada Greener Homes $5,000 retrofit grant",
+    "line": "Paid up to $5,000 for home heat pumps, insulation and solar retrofits plus $600 for EnerGuide audits; closed to new applicants in February 2024.",
+    "c": "home",
+    "f": "home",
+    "k": "Grant",
+    "h": "Y",
+    "d": "",
+    "b": 0,
+    "basis": "",
+    "n": false,
+    "s": "ended",
+    "l": 999,
+    "law": "NRCan Greener Homes Program",
+    "srcTitle": "Natural Resources Canada — Canada Greener Homes Initiative",
+    "srcUrl": "https://www.budget.canada.ca/update-miseajour/2024/report-rapport/FES-EEA-2024-en.pdf",
+    "steps": [
+      [
+        "Check provincial utility heat-pump rebates instead",
+        "Provincial clean-energy and heat-pump rebates remain active in several provinces."
+      ]
+    ],
+    "needs": [
+      "EnerGuide pre- and post-retrofit evaluations (for grandfathered applicants)"
+    ],
+    "watch": [
+      "Closed to new federal grant applications."
+    ]
+  },
+  {
+    "slug": "covid-self-employed-Ventilation-credit",
+    "name": "Small business air quality improvement tax credit (25%)",
+    "line": "Refundable 25% credit on up to $10,000 per location for HVAC and HEPA upgrades by sole proprietors and partnerships; ended after December 31, 2022.",
+    "c": "biz",
+    "f": "biz",
+    "k": "Refundable credit",
+    "h": "C",
+    "d": "",
+    "b": 0,
+    "basis": "",
+    "n": false,
+    "s": "ended",
+    "l": 127,
+    "law": "ITA s. 127.43",
+    "srcTitle": "CRA — Air quality improvement tax credit (Ended)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/archived-general-income-tax-benefit-package-2022/non-residents/5013-g/guide-non-residents-deemed-residents-federal-non-refundable-tax-credits.html",
+    "steps": [
+      [
+        "Deduct commercial HVAC upgrades through standard Capital Cost Allowance (CCA) instead",
+        "Use regular CCA classes on Form T2125 or T2 Schedule 8."
+      ]
+    ],
+    "needs": [
+      "T2125 CCA schedule"
+    ],
+    "watch": [
+      "The 25% refundable ventilation credit window closed December 31, 2022."
+    ]
+  },
+  {
+    "slug": "prescribed-rate-family-loan",
+    "name": "Prescribed-rate loan to a lower-income spouse or family trust",
+    "line": "Lend investment capital to a lower-earning spouse or family trust at the CRA prescribed interest rate in effect when the loan is made—so dividends and capital gains are taxed at their lower bracket forever, as long as they pay the interest by January 30 each year.",
+    "c": "inv",
+    "f": "inv highearner kids",
+    "k": "Lower rate",
+    "h": "C",
+    "d": "D",
+    "b": 3200,
+    "basis": "illustratively on $100k shifted from 33% to 14% bracket",
+    "n": false,
+    "s": "open",
+    "l": 74,
+    "law": "ITA s. 74.5(1) · Jan 30 Interest Rule",
+    "srcTitle": "CRA — Prescribed interest rates and income attribution exceptions",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html",
+    "steps": [
+      [
+        "Draft a formal written promissory note at the CRA prescribed rate",
+        "Lock in the CRA prescribed rate for the quarter in which the loan is advanced."
+      ],
+      [
+        "Pay the annual interest by January 30 of every year without fail",
+        "The borrowing spouse must pay the interest from their own bank account on or before January 30 following each calendar year."
+      ],
+      [
+        "Report interest paid on the borrower’s Line 22100 and interest received on the lender’s Line 12100",
+        "The net investment yield above the prescribed rate stays taxed in the lower-income spouse’s hands."
+      ]
+    ],
+    "needs": [
+      "Written loan agreement / promissory note",
+      "Cancelled cheque or bank transfer receipt dated on or before January 30 every year"
+    ],
+    "watch": [
+      "Missing the January 30 interest payment deadline by even 1 day permanently destroys the attribution exemption for that year and every future year for the life of the loan."
+    ]
+  },
+  {
+    "slug": "employee-stock-options-50-percent-deduction",
+    "name": "Employee stock options 50% deduction (Line 24900)",
+    "line": "Deduct 50% of the taxable employment benefit on qualifying stock options on Line 24900 (subject to the $200,000 annual vesting cap for large public companies; uncapped for CCPC options held 2+ years).",
+    "c": "equity",
+    "f": "equity startup job highearner",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 16500,
+    "basis": "on $100,000 qualifying CCPC or within-$200k option benefit",
+    "n": false,
+    "s": "open",
+    "l": 110,
+    "law": "ITA s. 110(1)(d),(d.1) · Line 24900",
+    "srcTitle": "CRA Line 24900 — Security options deductions",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html",
+    "steps": [
+      [
+        "Hold CCPC option shares for at least 24 months (or verify your options weren't issued in-the-money)",
+        "For a CCPC, the taxable benefit is deferred until the year you actually sell the shares, not the year you exercise the option."
+      ],
+      [
+        "Check T4 Box 38 and Box 39 / Form T1212",
+        "Claim the security options deduction on Line 24900."
+      ]
+    ],
+    "needs": [
+      "T4 slip (Box 14, Box 38, Box 39) and Form T1212 (Statement of Deferred Security Options Benefits)"
+    ],
+    "watch": [
+      "For non-CCPC employers with consolidated revenues over $500M, only the first $200,000 of options vesting per calendar year (measured by grant-date share value) gets the Line 24900 deduction."
+    ]
+  },
+  {
+    "slug": "zero-emission-business-vehicle-class-54",
+    "name": "100% first-year write-off on a business EV up to $61,000 (CCA Class 54)",
+    "line": "A business or self-employed professional buying an eligible zero-emission passenger vehicle (CCA Class 54) gets an enhanced first-year CCA ceiling up to $61,000 (vs $37,000 for gas cars in Class 10.1), prorated by business-use mileage.",
+    "c": "biz",
+    "f": "biz startup",
+    "k": "Deduction",
+    "h": "C",
+    "d": "D",
+    "b": 18150,
+    "basis": "at 33% on $55,000 enhanced Class 54 first-year CCA",
+    "n": false,
+    "s": "open",
+    "l": 20,
+    "law": "ITA Reg. 1100 · CCA Class 54 · Form T2125",
+    "srcTitle": "CRA — Zero-emission vehicles (CCA Class 54 and Class 55)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/classes-depreciable-property/zero-emission-vehicles.html",
+    "steps": [
+      [
+        "Purchase a new plug-in hybrid or battery-electric vehicle and put it in service before December 31",
+        "Must not have been claimed for a federal iZEV point-of-sale purchase incentive on the same vehicle if claiming Class 54."
+      ],
+      [
+        "Keep a full 12-month (or 3-month sample) mileage logbook",
+        "Only the business-kilometres divided by total annual kilometres is deductible."
+      ]
+    ],
+    "needs": [
+      "Bill of sale and contemporaneous mileage logbook (date, destination, purpose, km)",
+      "Form T2125 or T2 Schedule 8"
+    ],
+    "watch": [
+      "You cannot claim both the federal iZEV consumer rebate and Class 54 enhanced CCA on the same vehicle—if you took the iZEV rebate, the car goes into Class 10 or 10.1."
+    ]
+  },
+  {
+    "slug": "lifelong-learning-plan-llp-rrsp",
+    "name": "Withdraw $20,000 tax-free from your RRSP for full-time school (LLP)",
+    "line": "Withdraw up to $10,000 a calendar year ($20,000 total) from your RRSP with zero withholding tax under the Lifelong Learning Plan (Form RC96) to finance full-time training or post-secondary education for yourself or your spouse.",
+    "c": "ret",
+    "f": "student job biz",
+    "k": "Deferral",
+    "h": "Y",
+    "d": "D",
+    "b": 3300,
+    "basis": "on $10,000/yr untaxed RRSP withdrawal",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146.02 · Form RC96",
+    "srcTitle": "CRA — Lifelong Learning Plan (LLP)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan.html",
+    "steps": [
+      [
+        "Enrol in a qualifying educational program of at least 3 consecutive months (10+ hours/week)",
+        "Students with a disability can qualify on a part-time basis."
+      ],
+      [
+        "Submit Form RC96 to your RRSP financial institution",
+        "Repay 1/10th per year over a 10-year repayment period on Schedule 7."
+      ]
+    ],
+    "needs": [
+      "Form RC96 (Lifelong Learning Plan Request to Withdraw Funds from an RRSP)",
+      "Written offer of enrolment before March of the following year"
+    ],
+    "watch": [
+      "You can use the LLP for yourself or your spouse/common-law partner, but never for your children’s tuition."
+    ]
+  },
+  {
+    "slug": "allowable-business-investment-loss-abil",
+    "name": "Allowable Business Investment Loss (ABIL) against regular salary",
+    "line": "If you lose money on shares or debt of a small business corporation (CCPC) that goes bankrupt or insolvent, 50% of the loss is an ABIL on Line 21700 that deducts against ANY income (including T4 salary), unlike ordinary capital losses.",
+    "c": "biz",
+    "f": "startup inv highearner",
+    "k": "Deduction",
+    "h": "C",
+    "d": "D",
+    "b": 8250,
+    "basis": "illustratively at 33% on a $50,000 failed CCPC investment",
+    "n": false,
+    "s": "open",
+    "l": 39,
+    "law": "ITA s. 39(1)(c), 50(1) · Line 21700",
+    "srcTitle": "CRA Line 21700 — Business investment loss",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html",
+    "steps": [
+      [
+        "Elect under ITA s. 50(1) if you still hold the worthless shares or bad debt on December 31",
+        "You don't have to sell to a third party for $1—attaching a signed section 50(1) election letter deems the bad debt or insolvent CCPC shares disposed of for $0 at year-end."
+      ],
+      [
+        "Report gross loss on Line 21699 and deductible ABIL on Line 21700",
+        "At least 90% of the CCPC's assets must have been used in an active business in Canada within the preceding 12 months."
+      ]
+    ],
+    "needs": [
+      "Signed ITA s. 50(1) election letter",
+      "Proof of corporate insolvency/cessation of operations and original share subscription/loan records"
+    ],
+    "watch": [
+      "Any Lifetime Capital Gains Exemption (LCGE) you claimed in earlier years reduces your ABIL dollar-for-dollar."
+    ]
+  },
+  {
+    "slug": "disability-supports-deduction-line-21500",
+    "name": "Disability supports deduction (Line 21500, no 3% threshold)",
+    "line": "Deduct attendant care, sign-language interpreters, talking textbooks, Braille equipment and job coaching incurred so a person with an impairment could work or attend school—as a full income deduction on Line 21500 with NO 3% net-income reduction.",
+    "c": "health",
+    "f": "dtc job biz student",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 3300,
+    "basis": "at 33% on $10,000 of work/school attendant care",
+    "n": false,
+    "s": "open",
+    "l": 64,
+    "law": "ITA s. 64 · Line 21500 · Form T929",
+    "srcTitle": "CRA Line 21500 — Disability supports deduction (Form T929)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "steps": [
+      [
+        "Complete Form T929 instead of lumping everything into Line 33099 medical expenses",
+        "Line 21500 deducts at your top marginal rate (up to 33% federally) instead of the 14% credit rate AND skips the $2,834 / 3% medical threshold."
+      ],
+      [
+        "Split expenses between Line 21500 and Line 33099 if beneficial",
+        "You can claim up to your earned income (or $15,000 student cap) on Line 21500 and put any leftover on Line 33099."
+      ]
+    ],
+    "needs": [
+      "Form T929 (Disability Supports Deduction)",
+      "Medical practitioner prescription/certification and receipts"
+    ],
+    "watch": [
+      "Only the person with the disability can claim Line 21500—it cannot be claimed by a supporting spouse or parent."
+    ]
+  },
+  {
+    "slug": "private-health-services-plan-phsp-t2125",
+    "name": "Deduct 100% of family health & dental via a Private Health Services Plan (PHSP)",
+    "line": "A sole proprietor (Form T2125) or CCPC can deduct 100% of family medical, dental and vision bills as a business expense through an CRA-compliant PHSP or Health Spending Account (Line 9804), turning after-tax medical expenses into a pre-tax business write-off.",
+    "c": "biz",
+    "f": "biz startup",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 1980,
+    "basis": "at 33% on $6,000 of family dental/medical bills",
+    "n": false,
+    "s": "open",
+    "l": 20,
+    "law": "ITA s. 20.01 · Form T2125 Line 9804",
+    "srcTitle": "CRA — Private Health Services Plan (PHSP) premiums & Employers' Guide T4130",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+    "steps": [
+      [
+        "Establish a PHSP / Health Spending Account with a third-party administrator",
+        "For an incorporated owner with T4 income, the corporation deducts the cost + admin fee and the employee receives 100% tax-free reimbursement."
+      ],
+      [
+        "Observe ITA s. 20.01 dollar caps if you are an unincorporated sole proprietor with no arm’s-length employees",
+        "Unincorporated sole proprietors without full-time arm's-length employees are capped at $1,500 per adult and $750 per child unless over 50% of employees are arm's-length."
+      ]
+    ],
+    "needs": [
+      "PHSP plan agreement and third-party administrator receipts",
+      "Form T2125 or corporate T2 expense entry"
+    ],
+    "watch": [
+      "A shareholder who receives only dividends and no T4 employment duties cannot receive tax-free PHSP benefits as an employee."
+    ]
+  },
+  {
+    "slug": "quebec-federal-tax-abatement",
+    "name": "16.5% Refundable Quebec Abatement on federal tax (Line 44000)",
+    "line": "Residents of Quebec on December 31 receive an automatic 16.5% refundable abatement on their basic federal tax on Line 44000 (because Quebec administers its own provincial programs and Revenu Québec TP-1 return).",
+    "c": "basics",
+    "f": "job biz inv retired",
+    "k": "Refundable credit",
+    "h": "Y",
+    "d": "A",
+    "b": 4125,
+    "basis": "16.5% off $25,000 of basic federal tax",
+    "n": false,
+    "s": "open",
+    "l": 120,
+    "law": "ITA s. 120(2) · Line 44000",
+    "srcTitle": "CRA Line 44000 — Refundable Quebec abatement",
+    "srcUrl": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/ndvdls/tpcs/ncm-tx/pymnts/nstlmnts/Instalment-chart-fill-26e.pdf",
+    "steps": [
+      [
+        "Reside in Quebec on December 31 (or earn business income in Quebec)",
+        "Multiply your basic federal tax (Line 42900) by 16.5% and enter on Line 44000 of your federal T1 return."
+      ],
+      [
+        "File your separate Revenu Québec TP-1 return by April 30",
+        "Quebec is the only province where individuals file both a federal T1 return with the CRA and a separate TP-1 return with Revenu Québec."
+      ]
+    ],
+    "needs": [
+      "T1 General Step 6 (Line 44000)"
+    ],
+    "watch": [
+      "The 16.5% abatement reduces your effective top federal marginal rate in Quebec from 33% down to 27.555% before Quebec provincial tax."
+    ]
+  },
+  {
+    "slug": "tradespersons-tools-deduction-1000",
+    "name": "Employed tradespersons’ & apprentice mechanics’ tools deduction",
+    "line": "Employed tradespersons can deduct up to $1,000 of the cost of eligible new tools certified by their employer on Form T2200 (above the indexed threshold), and eligible apprentice mechanics can deduct an additional percentage of tool costs on Form T777.",
+    "c": "pay",
+    "f": "trades job",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 330,
+    "basis": "at 33% on $1,000 tradesperson tools deduction",
+    "n": false,
+    "s": "open",
+    "l": 8,
+    "law": "ITA s. 8(1)(r),(s) · Line 22900 · Form T777",
+    "srcTitle": "CRA Guide T4044 Chapter 7 — Employed tradespersons & apprentice mechanics",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "steps": [
+      [
+        "Buy new tools required as a condition of your job as a tradesperson",
+        "Used tools do not qualify—the tool must not have been used for any purpose before you bought it."
+      ],
+      [
+        "Have your employer sign Form T2200 certifying the tools were required",
+        "Enter the deduction on Form T777 and Line 22900, and claim the GST/HST rebate on Form GST370."
+      ]
+    ],
+    "needs": [
+      "Form T2200 signed by employer",
+      "Itemized tool purchase receipts and Form T777"
+    ],
+    "watch": [
+      "Cell phones and general laptops do not count as tradesperson tools unless they are specialized diagnostic equipment used solely for measuring or testing."
+    ]
+  },
+  {
+    "slug": "first-time-home-buyers-rrsp-to-fhsa-transfer",
+    "name": "Tax-free transfer from your RRSP into your FHSA (Form RC720)",
+    "line": "Short on cash before December 31? Transfer up to $8,000 of existing RRSP funds directly into your FHSA on Form RC720: you don’t get a second tax deduction, but you permanently convert taxable RRSP money (which would have to be repaid under the HBP) into 100% tax-free FHSA money that NEVER has to be repaid.",
+    "c": "home",
+    "f": "fhsa home",
+    "k": "Tax-free later",
+    "h": "Y",
+    "d": "D",
+    "b": 2640,
+    "basis": "on $8,000/yr converted from repayable RRSP to tax-free FHSA",
+    "n": false,
+    "s": "open",
+    "l": 146,
+    "law": "ITA s. 146(16), 146.6 · Form RC720",
+    "srcTitle": "CRA — Transfers from your RRSPs to your FHSAs (Form RC720)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/make-most-your-first-home-savings-account.html",
+    "steps": [
+      [
+        "Check your available FHSA participation room ($8,000/yr + up to $8,000 carry-forward)",
+        "A transfer from an RRSP uses your FHSA participation room for the year."
+      ],
+      [
+        "Submit Form RC720 to your financial institution before December 31",
+        "Never withdraw the cash yourself—it must be a direct trustee-to-trustee transfer on Form RC720."
+      ]
+    ],
+    "needs": [
+      "Form RC720 (Transfer from your RRSP to your FHSA)"
+    ],
+    "watch": [
+      "Transferring from an RRSP does NOT restore your RRSP contribution room and gives no new Line 20805 deduction—so only do this if you don't have outside cash to contribute to your FHSA."
+    ]
+  },
+  {
+    "slug": "quarterly-tax-instalment-optimization",
+    "name": "Use the current-year or prior-year instalment option by Dec 15 (Line 47600)",
+    "line": "If the CRA sends you an instalment reminder because your net tax owing exceeded $3,000 ($1,800 in Quebec), you don’t have to pay the CRA’s no-calculation billing if your 2026 income dropped—switch to the current-year option before the December 15 final instalment to avoid overpaying or triggering 10% instalment interest.",
+    "c": "basics",
+    "f": "biz inv retired highearner",
+    "k": "Deferral",
+    "h": "Y",
+    "d": "I",
+    "b": 0,
+    "basis": "Avoids CRA non-deductible instalment interest & penalty",
+    "n": false,
+    "s": "open",
+    "l": 156,
+    "law": "ITA s. 156 · Line 47600",
+    "srcTitle": "CRA — Calculation chart for instalment payments for 2026",
+    "srcUrl": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/ndvdls/tpcs/ncm-tx/pymnts/nstlmnts/Instalment-chart-fill-26e.pdf",
+    "steps": [
+      [
+        "Compare the three official CRA instalment methods (No-calculation, Prior-year, Current-year)",
+        "You can legally pay the lowest of the three methods."
+      ],
+      [
+        "Make an early or larger final payment before December 15 to offset an earlier missed instalment",
+        "CRA instalment interest is offset by contra-interest earned when you pay an instalment early."
+      ]
+    ],
+    "needs": [
+      "CRA Calculation Chart for Instalment Payments for 2026",
+      "Form INNS1 instalment reminder"
+    ],
+    "watch": [
+      "If you pick the current-year option and underestimate your 2026 tax, the CRA charges compounded daily prescribed instalment interest that is NOT tax-deductible."
+    ]
+  },
+  {
+    "slug": "workplace-group-benefits-and-rpp-match",
+    "name": "Employer RPP/DPSP matching & PHSP health plan election at open enrolment",
+    "line": "Employer contributions to a Registered Pension Plan (RPP) or Deferred Profit Sharing Plan (DPSP, up to $17,695 in 2026) and employer-paid private health/dental plan premiums (outside Quebec) are 100% excluded from your taxable T4 income.",
+    "c": "pay",
+    "f": "job",
+    "k": "Exclusion",
+    "h": "E",
+    "d": "E",
+    "b": 5839,
+    "basis": "at 33% on $17,695 2026 DPSP limit",
+    "n": false,
+    "s": "open",
+    "l": 6,
+    "law": "ITA s. 6(1)(a) · Line 20700",
+    "srcTitle": "CRA — DPSP 2026 limit ($17,695) & Employers' Guide T4130",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "steps": [
+      [
+        "Opt in to the maximum employer RPP or DPSP match during workplace open enrolment",
+        "Your own RPP contributions are deducted on Line 20700 right off each paycheque."
+      ],
+      [
+        "Allocate flex benefit credits to your Health Care Spending Account (HCSA)",
+        "Employer-funded HCSA reimbursements for medical and dental care are 100% tax-free federally."
+      ]
+    ],
+    "needs": [
+      "Workplace open-enrolment portal election"
+    ],
+    "watch": [
+      "Employer-paid group life insurance premiums ARE a taxable benefit in Box 40 of your T4, unlike health and dental premiums."
+    ]
+  },
+  {
+    "slug": "workplace-td1-source-deduction-reduction",
+    "name": "File Form TD1 or Form T1213 to stop over-withholding on every paycheque",
+    "line": "Instead of lending the CRA an interest-free refund until May, give HR an updated 2026 Form TD1 (for tuition, caregiver, disability or dependant credits) or file Form T1213 with the CRA to cut tax withheld at source for RRSP contributions, child care and support payments.",
+    "c": "pay",
+    "f": "job kids student dtc",
+    "k": "Deferral",
+    "h": "E",
+    "d": "E",
+    "b": 0,
+    "basis": "Gets your tax refund in every paycheque instead of April",
+    "n": false,
+    "s": "open",
+    "l": 153,
+    "law": "ITA s. 153(1.1) · Form TD1 & Form T1213",
+    "srcTitle": "CRA Form TD1 2026 Personal Tax Credits Return & Form T1213",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "steps": [
+      [
+        "Give your employer an updated federal Form TD1 and provincial Form TD1ON/TD1BC/etc.",
+        "Include your 2026 tuition, disability or dependant amounts so payroll withholds less tax immediately."
+      ],
+      [
+        "Submit Form T1213 to the CRA for recurring RRSP, FHSA or childcare deductions",
+        "Once the CRA issues a Letter of Authority, your employer reduces your paycheque tax withholding all year."
+      ]
+    ],
+    "needs": [
+      "Form TD1 (2026 Personal Tax Credits Return)",
+      "Form T1213 (Request to Reduce Tax Deductions at Source)"
+    ],
+    "watch": [
+      "If you work two jobs at the same time, check the 'More than one employer' box on the second employer’s TD1 so you don't double-claim the $16,452 Basic Personal Amount and owe tax in April."
+    ]
+  },
+  {
+    "slug": "rental-property-cca-and-current-repairs",
+    "name": "Rental property expenses & CCA shelter (Form T776)",
+    "line": "Deduct mortgage interest (not principal), property tax, insurance, utilities, management fees and maintenance repairs on Form T776 (Line 12600)—and use Capital Cost Allowance (CCA) on the building to bring net rental income down to $0.",
+    "c": "home",
+    "f": "rental inv",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "D",
+    "b": 0,
+    "basis": "Shelters rental income up to 100%",
+    "n": false,
+    "s": "open",
+    "l": 20,
+    "law": "ITA s. 20(1)(a),(c) · Line 12600 · Form T776",
+    "srcTitle": "CRA — Rental income (Form T776)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/rental-income-line-12599-gross-line-12600-net.html",
+    "steps": [
+      [
+        "Separate current repairs (100% deductible immediately) from capital improvements (depreciated via CCA)",
+        "Repainting or fixing a leaky roof is a current expense; adding a new room or upgrading vinyl siding to brick is capital."
+      ],
+      [
+        "Claim CCA only up to your net rental profit",
+        "By law, you cannot use CCA to create or increase a net rental loss."
+      ]
+    ],
+    "needs": [
+      "Form T776 (Statement of Real Estate Rentals)",
+      "Annual mortgage interest statement and property tax bill"
+    ],
+    "watch": [
+      "Never claim CCA on a portion of your own principal residence that you rent out (such as a basement suite)—claiming CCA on your home forfeits the Principal Residence Exemption on that portion of the property."
+    ]
+  },
+  {
+    "slug": "self-employed-t2125-home-and-expenses",
+    "name": "Business-use-of-home & operating deductions for sole proprietors (Form T2125)",
+    "line": "Unlike T4 employees, self-employed sole proprietors and freelancers (Form T2125) can deduct their home-office share of mortgage interest, property taxes, home insurance, utilities and maintenance, plus 100% of business software, professional fees, advertising and 50% of client meals.",
+    "c": "biz",
+    "f": "biz",
+    "k": "Deduction",
+    "h": "Y",
+    "d": "J",
+    "b": 0,
+    "basis": "Deducts directly from self-employed gross revenue",
+    "n": false,
+    "s": "open",
+    "l": 18,
+    "law": "ITA s. 18(12) · Form T2125",
+    "srcTitle": "CRA — Business-use-of-home expenses (Form T2125)",
+    "srcUrl": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/business-use-home-expenses.html",
+    "steps": [
+      [
+        "Verify your home workspace is your principal place of business (or used exclusively to earn business income and meet clients regularly)",
+        "Calculate the square footage of your workspace divided by total finished home area."
+      ],
+      [
+        "Carry forward any unused business-use-of-home expenses indefinitely",
+        "Home-office expenses cannot create a business loss, but any excess carries forward to offset next year’s T2125 profit."
+      ]
+    ],
+    "needs": [
+      "Form T2125 (Statement of Business or Professional Activities)",
+      "Mortgage interest, property tax, insurance and utility statements"
+    ],
+    "watch": [
+      "Even if your T1 filing deadline is June 15 because you or your spouse are self-employed, any balance of tax owing is still due on April 30."
+    ]
+  }
+]

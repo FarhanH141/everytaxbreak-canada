@@ -1,0 +1,273 @@
+{
+  "AB": {
+    "n": "Alberta",
+    "bpa": "$22,323",
+    "rows": [
+      {
+        "name": "Alberta Basic Personal Amount ($22,323 — highest in Canada)",
+        "line": "Alberta’s Line 58040 Basic Personal Amount is $22,323 (over $5,800 higher than the federal BPA), shielding your first $22,323 from Alberta’s provincial income tax.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html"
+      },
+      {
+        "name": "Alberta Adoption Expenses Credit ($19,354 max)",
+        "line": "Claim up to $19,354 per eligible child on Line 58330 of Form AB428 in the year an adoption is finalized.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31300-adoption-expenses.html"
+      },
+      {
+        "name": "No provincial volunteer firefighter / SAR credit in Alberta",
+        "line": "Alberta Form AB428 does not have a provincial equivalent to federal Line 31220 / 31240.",
+        "kind": "Not followed",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Alberta Line 58040 Basic Personal Amount is $22,323 (the highest provincial BPA in Canada).",
+      "pension-income-amount-and-splitting": "Alberta Form AB428 Line 58360 Pension Income Amount is capped at $1,719.",
+      "adoption-expenses-credit": "Alberta Form AB428 Line 58330 allows up to $19,354 per child.",
+      "volunteer-firefighters-search-and-rescue": "Alberta has no provincial equivalent on Form AB428 (federal $6,000 still applies)."
+    }
+  },
+  "BC": {
+    "n": "British Columbia",
+    "bpa": "$12,932",
+    "rows": [
+      {
+        "name": "BC Renter’s Tax Credit ($400 refundable credit on Form BC479)",
+        "line": "Eligible British Columbia tenants who occupied a rental unit for at least 6 one-month periods can claim a refundable credit of up to $400 on Form BC479.",
+        "kind": "Refundable credit",
+        "src": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit"
+      },
+      {
+        "name": "BC Training and Education Savings Grant ($1,200 BCTESG)",
+        "line": "A one-time $1,200 BC government grant paid into an RESP for resident children aged 6 to 9 with zero parental contribution required.",
+        "kind": "Grant",
+        "src": "https://www2.gov.bc.ca/gov/content/education-training/k-12/support/bc-training-and-education-savings-grant"
+      },
+      {
+        "name": "BC Volunteer Firefighters & Search and Rescue Credit ($3,000)",
+        "line": "Claim an additional $3,000 provincial credit on Form BC428 on top of the $6,000 federal credit.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "British Columbia Line 58040 Basic Personal Amount is $12,932.",
+      "pension-income-amount-and-splitting": "BC Form BC428 Line 58360 Pension Income Amount is capped at $1,000.",
+      "adoption-expenses-credit": "BC Form BC428 Line 58330 matches the $19,580 federal maximum.",
+      "volunteer-firefighters-search-and-rescue": "BC Form BC428 adds a $3,000 provincial credit for 200+ hours.",
+      "resp-canada-education-savings-grant": "BC adds a one-time $1,200 BCTESG grant for children aged 6 to 9."
+    }
+  },
+  "MB": {
+    "n": "Manitoba",
+    "bpa": "$15,780",
+    "rows": [
+      {
+        "name": "Manitoba Basic Personal Amount ($15,780, phases out $200k–$400k)",
+        "line": "Manitoba’s Line 58040 BPA is $15,780 if your net income is under $200,000, phasing down on Worksheet MB428 to $0 at $400,000 or more.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html"
+      },
+      {
+        "name": "Manitoba Volunteer Firefighters & Search and Rescue Credit ($6,000)",
+        "line": "Manitoba matches the full $6,000 federal amount on Form MB428 for 200+ volunteer hours.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Manitoba Line 58040 BPA is $15,780 (phases down between $200,000 and $400,000 of net income).",
+      "pension-income-amount-and-splitting": "Manitoba Line 58360 Pension Income Amount is capped at $1,000.",
+      "volunteer-firefighters-search-and-rescue": "Manitoba Form MB428 provides a full $6,000 provincial credit."
+    }
+  },
+  "NB": {
+    "n": "New Brunswick",
+    "bpa": "$13,396",
+    "rows": [
+      {
+        "name": "New Brunswick Volunteer Firefighters & SAR Credit ($5,000)",
+        "line": "Claim $5,000 on Form NB428 in addition to the $6,000 federal credit.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "New Brunswick Line 58040 Basic Personal Amount is $13,396.",
+      "volunteer-firefighters-search-and-rescue": "New Brunswick Form NB428 provides a $5,000 provincial credit."
+    }
+  },
+  "NL": {
+    "n": "Newfoundland and Labrador",
+    "bpa": "$11,067",
+    "rows": [
+      {
+        "name": "Newfoundland and Labrador Volunteer Firefighters & SAR Credit ($3,000)",
+        "line": "Claim $3,000 on Form NL428 in addition to the $6,000 federal credit.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Newfoundland and Labrador Line 58040 Basic Personal Amount is $11,067.",
+      "volunteer-firefighters-search-and-rescue": "NL Form NL428 provides a $3,000 provincial credit."
+    }
+  },
+  "NT": {
+    "n": "Northwest Territories",
+    "bpa": "$17,842",
+    "rows": [
+      {
+        "name": "Northwest Territories Basic Personal Amount ($17,842) & Cost of Living Offset",
+        "line": "NWT residents claim $17,842 on Line 58040 of Form NT428 plus the territorial Cost of Living Tax Credit on Form NT479, alongside federal Northern Residents Deductions (Form T2222).",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Northwest Territories Line 58040 Basic Personal Amount is $17,842.",
+      "northern-residents-deductions": "All of NWT qualifies as Prescribed Northern Zone A ($22.00/day residency deduction on Form T2222)."
+    }
+  },
+  "NS": {
+    "n": "Nova Scotia",
+    "bpa": "$11,744",
+    "rows": [
+      {
+        "name": "Nova Scotia Volunteer Firefighters & Ground Search and Rescue Tax Credit",
+        "line": "Claim the refundable provincial credit on Form NS479 in addition to the $6,000 federal Line 31220/31240 credit.",
+        "kind": "Refundable credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Nova Scotia Line 58040 Basic Personal Amount is $11,744.",
+      "volunteer-firefighters-search-and-rescue": "Nova Scotia provides a dedicated refundable credit on Form NS479."
+    }
+  },
+  "NU": {
+    "n": "Nunavut",
+    "bpa": "$19,274",
+    "rows": [
+      {
+        "name": "Nunavut Basic Personal Amount ($19,274) & Zone A Northern Residency",
+        "line": "Nunavut residents claim $19,274 on Line 58040 of Form NU428 and qualify for the full $22.00/day Zone A Northern Residents Deduction on Form T2222.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Nunavut Line 58040 Basic Personal Amount is $19,274.",
+      "northern-residents-deductions": "All of Nunavut qualifies as Prescribed Northern Zone A ($22.00/day on Form T2222)."
+    }
+  },
+  "ON": {
+    "n": "Ontario",
+    "bpa": "$12,989",
+    "rows": [
+      {
+        "name": "Ontario Basic Personal Amount ($12,989 in 2026 / $12,747 in 2025) & Ontario Tax Reduction",
+        "line": "Indexed by 1.9% for 2026 (Form TD1ON), Ontario’s Line 58040 BPA is $12,989, and low-income Ontario filers get an additional $575 base Ontario Tax Reduction on Form ON428.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html"
+      },
+      {
+        "name": "Ontario Trillium Benefit (OEPTC, OSTC & Northern Ontario Energy Credit — Form ON-BEN)",
+        "line": "File Form ON-BEN with your T1 return to claim the Ontario Energy and Property Tax Credit (for rent or property tax paid), the Ontario Sales Tax Credit, and the Northern Ontario Energy Credit.",
+        "kind": "Refundable credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html"
+      },
+      {
+        "name": "Ontario Caregiver Amount (Line 58185) & Adoption Credit ($15,551 on Line 58330)",
+        "line": "Claim the Ontario Caregiver Amount on Worksheet ON428 (for an infirm relative with net income under $26,562) and up to $15,551 for adoption expenses on Line 58330.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html"
+      },
+      {
+        "name": "Ontario Surtax (20% over $5,818 provincial tax; 36% higher tier) & Health Premium ($0–$900)",
+        "line": "In 2026, Ontario’s 20% surtax starts when basic Ontario tax exceeds $5,818 (36% over $7,446), raising the value of RRSP and FHSA deductions for high earners.",
+        "kind": "Structure",
+        "src": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Ontario Line 58040 BPA is $12,989 for 2026 ($12,747 for 2025, indexed 1.9% per CRA T4032ON).",
+      "adoption-expenses-credit": "Ontario Line 58330 allows up to $15,551 of eligible adoption expenses per child.",
+      "canada-caregiver-amount": "Ontario Line 58185 Caregiver Amount applies when the infirm relative’s net income is under $26,562.",
+      "volunteer-firefighters-search-and-rescue": "Ontario has no provincial equivalent on Form ON428 (federal $6,000 still applies)."
+    }
+  },
+  "PE": {
+    "n": "Prince Edward Island",
+    "bpa": "$14,650",
+    "rows": [
+      {
+        "name": "PEI Basic Personal Amount ($14,650) & Volunteer Firefighters Credit ($3,000)",
+        "line": "PEI residents claim $14,650 on Line 58040 of Form PE428 and a $3,000 provincial volunteer firefighters’ / search-and-rescue credit.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Prince Edward Island Line 58040 Basic Personal Amount is $14,650.",
+      "volunteer-firefighters-search-and-rescue": "PEI Form PE428 adds a $3,000 provincial credit."
+    }
+  },
+  "QC": {
+    "n": "Quebec",
+    "bpa": "Revenu Québec TP-1",
+    "rows": [
+      {
+        "name": "16.5% Federal Refundable Quebec Abatement (Line 44000)",
+        "line": "Every Quebec resident gets an automatic 16.5% reduction of their federal basic tax on Line 44000 of their CRA T1 return.",
+        "kind": "Refundable credit",
+        "src": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/ndvdls/tpcs/ncm-tx/pymnts/nstlmnts/Instalment-chart-fill-26e.pdf"
+      },
+      {
+        "name": "Separate Revenu Québec TP-1 Return & QPIP Deduction (Line 22300 / 31215)",
+        "line": "Quebec residents deduct Quebec Parental Insurance Plan (QPIP) premiums and claim provincial credits (Solidarity Tax Credit, Childcare Credit, Senior Assistance) on the separate Revenu Québec TP-1 return.",
+        "kind": "Structure",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Quebec residents claim the 16.5% federal abatement on Line 44000 and file a separate TP-1 return with Revenu Québec.",
+      "child-care-expenses-deduction": "In Quebec, you can claim the basic contribution paid directly to a subsidized childcare provider federally on Line 21400, plus the refundable childcare credit on your TP-1."
+    }
+  },
+  "SK": {
+    "n": "Saskatchewan",
+    "bpa": "$19,491",
+    "rows": [
+      {
+        "name": "Saskatchewan Basic Personal Amount ($19,491) & First-Time Homebuyers’ Credit",
+        "line": "Saskatchewan’s Line 58040 BPA is $19,491 (second-highest provincial BPA after Alberta), and Form SK428 includes a provincial First-Time Homebuyers’ Amount and $3,000 Volunteer Firefighters’ Amount (Line 58315).",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Saskatchewan Line 58040 Basic Personal Amount is $19,491.",
+      "volunteer-firefighters-search-and-rescue": "Saskatchewan Form SK428 Line 58315 / 58316 adds a $3,000 provincial credit."
+    }
+  },
+  "YT": {
+    "n": "Yukon",
+    "bpa": "$16,452",
+    "rows": [
+      {
+        "name": "Yukon BPA Matches Federal Line 30000 ($16,452 in 2026) + Caregiver Child Credit (Line 58189)",
+        "line": "Yukon’s Line 58040 BPA automatically matches your federal Line 30000 amount ($16,452 in 2026 / $16,129 in 2025), and Yukon is the ONLY jurisdiction that provides a matching territorial credit for an infirm child under 18 on Line 58189.",
+        "kind": "Credit",
+        "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html"
+      }
+    ],
+    "notes": {
+      "basic-personal-amount-bpa": "Yukon Line 58040 matches your federal Line 30000 BPA ($16,452 in 2026; $16,129 in 2025).",
+      "canada-caregiver-amount": "Yukon is the only province or territory that matches the $2,687 infirm child under 18 credit on Line 58189 (Form YT428).",
+      "northern-residents-deductions": "All of Yukon qualifies as Prescribed Northern Zone A ($22.00/day residency deduction on Form T2222)."
+    }
+  }
+}

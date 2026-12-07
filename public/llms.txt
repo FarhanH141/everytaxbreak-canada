@@ -1,0 +1,7 @@
+# Every Tax Break Canada (2026 CRA Edition)
+> All 45 Canadian federal personal and CCPC tax breaks for 2026, grounded in the Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)) and Canada Revenue Agency T1 General guides.
+
+## Machine-Readable Endpoints
+- /breaks.md: Complete Markdown list of all Canadian federal tax breaks, CRA line numbers, deadlines and maximum savings
+- /breaks.json: Full JSON dataset including step-by-step instructions, required forms, and CRA audit pitfalls
+- /provinces.json: Provincial and territorial tax breaks and Line 58040 Basic Personal Amounts for all 13 jurisdictions (AB, BC, MB, NB, NL, NT, NS, NU, ON, PE, QC, SK, YT)

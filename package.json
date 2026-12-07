@@ -1,0 +1,11 @@
+{
+  "name": "everytaxbreak-canada",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Canadian version of everytaxbreak.com — Every tax break in the Canadian Income Tax Act (2026 CRA Edition)",
+  "scripts": {
+    "start": "npx serve public",
+    "deploy": "npx vercel --prod"
+  },
+  "license": "CC-BY-4.0"
+}
