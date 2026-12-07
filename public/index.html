@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Every tax break in the Act (2026): all 45 in Canada, with what each saves</title>
-  <meta name="description" content="All 45 Canadian federal tax breaks for 2026, each with what it can save, its CRA deadline and the Income Tax Act section behind it. Filter by job, province or situation. 19 close December 31.">
+  <title>Every tax break in the Act (2026): all 60 in Canada, with what each saves</title>
+  <meta name="description" content="All 60 Canadian federal tax breaks for 2026, each with what it can save, its CRA deadline and the Income Tax Act section behind it. Filter by job, province or situation. 30 close December 31.">
   <meta name="theme-color" content="#E4E6E9">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -771,7 +771,7 @@
         <span>/</span>
         <span>All breaks, A to Z</span>
       </nav>
-      <h1>All 45 breaks, A to Z.</h1>
+      <h1>All 60 breaks, A to Z.</h1>
       <p class="lede">Every open and recently ended Canadian federal tax break in alphabetical order, with its CRA line number and what it can save.</p>
       <div class="jump" id="az-jump"></div>
       <div class="hl" id="az-list"></div>
@@ -805,7 +805,7 @@
         <span>For your agent</span>
       </nav>
       <h1>Hand it to your agent.</h1>
-      <p class="lede">The whole Canadian list is structured for Claude, ChatGPT, Gemini or any tax assistant. Give it your T1 General return and Notice of Assessment and it checks all 45 breaks against your numbers.</p>
+      <p class="lede">The whole Canadian list is structured for Claude, ChatGPT, Gemini or any tax assistant. Give it your T1 General return and Notice of Assessment and it checks all 60 breaks against your numbers.</p>
       <section>
         <h2>Copy the prompt</h2>
         <p>Paste it into a chat with last year’s T1 return attached. To narrow it to your province and situation first, filter <button type="button" class="lnk" onclick="openMainView('home')">the list</button> and copy the prompt under it: your filters come with it.</p>
@@ -920,7 +920,7 @@ npx vercel --prod</div>
         </div>
         <div>
           <h2>Every page</h2>
-          <button type="button" class="f-lnk" onclick="openMainView('az')">All 45 breaks, A to Z</button>
+          <button type="button" class="f-lnk" onclick="openMainView('az')">All 60 breaks, A to Z</button>
           <button type="button" class="f-lnk" onclick="openMainView('home')">The list, with filters</button>
           <button type="button" class="f-lnk" onclick="openMainView('mylist')">My list</button>
           <button type="button" class="f-lnk" onclick="openMainView('agent')">For your agent</button>
@@ -3552,7 +3552,7 @@ npx vercel --prod</div>
         content = JSON.stringify(PROVINCES, null, 2);
         mime = "application/json;charset=utf-8";
       } else {
-        content = "# Every Tax Break Canada (llms.txt)\n\n- /breaks.md: Full Markdown catalog of all 45 Canadian federal tax breaks (2026 CRA & ITA rules)\n- /breaks.json: Structured JSON array of all breaks, steps, requirements and pitfalls\n- /provinces.json: All 13 Canadian provinces and territories (Line 58040 BPAs, provincial credits and notes)\n";
+        content = "# Every Tax Break Canada (llms.txt)\n\n- /breaks.md: Full Markdown catalog of all 60 Canadian federal tax breaks (2026 CRA & ITA rules)\n- /breaks.json: Structured JSON array of all breaks, steps, requirements and pitfalls\n- /provinces.json: All 13 Canadian provinces and territories (Line 58040 BPAs, provincial credits and notes)\n";
       }
       var blob = new Blob([content], { type: mime });
       var url = URL.createObjectURL(blob);
